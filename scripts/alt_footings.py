@@ -47,7 +47,9 @@ for c in SC:
     res_idx = [k for k, m in enumerate(subset) if m in rescored]
     rep["footings"][str(c)] = {"kendall_tau_b": float(kendalltau(o, u, variant="b").statistic), "n_pairs": int(len(i)),
                                 "n_pairs_swapped": disc, "rescored_down": int((d[res_idx] < 0).sum()),
-                                "rescored_up": int((d[res_idx] > 0).sum()), "max_abs_move": int(np.abs(d).max())}
+                                "rescored_up": int((d[res_idx] > 0).sum()), "max_abs_move": int(np.abs(d).max()),
+                                "median_mean7_change_rescored": float(np.median((u - o)[res_idx])),
+                                "median_mean7_change_normalized": float(np.median(np.delete(u - o, res_idx))) if len(subset) > len(res_idx) else None}
 res_idx = [k for k, m in enumerate(subset) if m in rescored]
 for c in (0.1, 10.0):
     a, b = np.sign(dr[1.0][res_idx]), np.sign(dr[c][res_idx])
