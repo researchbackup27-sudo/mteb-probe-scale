@@ -54,6 +54,19 @@ res_idx = [k for k, m in enumerate(subset) if m in rescored]
 for c in (0.1, 10.0):
     a, b = np.sign(dr[1.0][res_idx]), np.sign(dr[c][res_idx])
     rep["footings"][str(c)]["rescored_same_direction_as_unit"] = int((a == b).sum())
+norm_sub = [m for m in subset if m not in rescored]
+cells = [(m, t) for m in norm_sub for t in T7]
+within = [abs(nat[c] - off[c]) <= 0.005 for c in cells]
+rep["normalized_repro_within_0.5pt"] = float(np.mean(within)) if cells else None
+rep["normalized_repro_by_task"] = {t: float(np.mean([abs(nat[(m, t)] - off[(m, t)]) <= 0.005 for m in norm_sub])) for t in T7} if norm_sub else {}
+rep["normalized_models_off_any_task"] = int(sum(any(abs(nat[(m, t)] - off[(m, t)]) > 0.005 for t in T7) for m in norm_sub))
+if norm_sub:
+    sh = {(m, t): sw[(m.replace("/", "__"), t)][1.0] - nat[(m, t)] for m in norm_sub for t in T7}
+    rep["normalized_unit_max_task_shift"] = float(max(abs(v) for v in sh.values()))
+    rep["normalized_unit_max_mean7_shift"] = float(max(abs(np.mean([sh[(m, t)] for t in T7])) for m in norm_sub))
+    u1 = np.array([np.mean([off[(m, t)] + sw[(m.replace("/", "__"), t)][1.0] - nat[(m, t)] for t in T7]) for m in subset])
+    ni = [k for k, m in enumerate(subset) if m not in rescored]
+    rep["unit_pairs_swapped_both_normalized"] = int(sum(np.sign(o[a] - o[b]) * np.sign(u1[a] - u1[b]) < 0 for x, a in enumerate(ni) for b in ni[x + 1:]))
 os.makedirs(f"{W}/analysis_alt", exist_ok=True)
 json.dump(rep, open(f"{W}/analysis_alt/alt_report.json", "w"), indent=1)
 print(json.dumps(rep, indent=1))

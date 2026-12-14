@@ -35,5 +35,19 @@
    "median_mean7_change_normalized": 0.01771045298805185,
    "rescored_same_direction_as_unit": 34
   }
- }
+ },
+ "normalized_repro_within_0.5pt": 0.7545787545787546,
+ "normalized_repro_by_task": {
+  "Banking77Classification": 0.6282051282051282,
+  "MTOPDomainClassification": 0.9487179487179487,
+  "MassiveIntentClassification": 0.9358974358974359,
+  "MassiveScenarioClassification": 0.9102564102564102,
+  "ToxicConversationsClassification": 0.7051282051282052,
+  "TweetSentimentExtractionClassification": 0.6794871794871795,
+  "AmazonCounterfactualClassification": 0.47435897435897434
+ },
+ "normalized_models_off_any_task": 55,
+ "normalized_unit_max_task_shift": 0.003857421874999989,
+ "normalized_unit_max_mean7_shift": 0.0007294152301326509,
+ "unit_pairs_swapped_both_normalized": 0
 }

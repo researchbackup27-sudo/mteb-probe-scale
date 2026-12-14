@@ -103,6 +103,12 @@ if os.path.exists(_ap):
     _a = json.load(open(_ap)); _F = _a["footings"]
     mac["altN"] = str(_a["n_subset"]); mac["altRes"] = str(_a["n_rescored"]); mac["altNorm"] = str(_a["n_normalized"])
     mac["altPairs"] = f"{_F['1.0']['n_pairs']:,}".replace(",", "{,}")
+    if _a.get("normalized_repro_within_0.5pt") is not None:
+        mac["altNormRepro"] = f"{100 * _a['normalized_repro_within_0.5pt']:.0f}"
+        mac["altNormReproBank"] = f"{100 * _a['normalized_repro_by_task']['Banking77Classification']:.0f}"
+        mac["altNormOffAny"] = str(_a["normalized_models_off_any_task"])
+        mac["altNormShiftTask"] = f"{100 * _a['normalized_unit_max_task_shift']:.2f}"
+        mac["altNormShiftMean"] = f"{100 * _a['normalized_unit_max_mean7_shift']:.2f}"
     for c, nm in (("0.1", "Tenth"), ("1.0", "Unit"), ("10.0", "Ten")):
         g = _F[c]
         mac[f"altTau{nm}"] = f"{g['kendall_tau_b']:.3f}"; mac[f"altSwap{nm}"] = f"{g['n_pairs_swapped']:,}".replace(",", "{,}")
