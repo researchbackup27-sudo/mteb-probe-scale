@@ -31,6 +31,8 @@ Code for:
     non-reproducing models, Polish).
   - `analyze_ranks_pl_excl.py`: the Polish ranking without the models that do not reproduce.
   - `top_audit.py`: normalisation status of the top of the official ranking.
+  - `alt_footings.py`: rankings at 0.1, 1 and 10 times unit length on the models encoded for this check
+    (the re-scored models and the normalised models in `data/rescore_normalized.jsonl`).
   - `paper_numbers.py`: the numbers quoted in the text, as LaTeX macros.
   - `results_tables.py`, `repro_tophalf.py`, `analyze_fix.py`, `scale_sweep.py`, `sweep_summary.py`,
     `release_versions.py`, `token_lengths.py`: the remaining tables and checks.
@@ -38,7 +40,7 @@ Code for:
   - `module_check.py`: recomputes the primary ranking result with `mteb_probe_scale.py` and compares
     it with the saved report.
 - `data/`: the saved outputs the analysis scripts read (official scores, audits, per-draw scores of
-  every re-scored model, the models that failed to load, IMDb token counts, fix-arm and sweep scores, and the analysis outputs). The embedding cache
+  every re-scored model, the models that failed to load, IMDb token counts, fix-arm and sweep scores, the normalised models encoded for the check at other common lengths, and the analysis outputs). The embedding cache
   is not part of the release.
 
 ```
@@ -59,6 +61,7 @@ python scripts/repro_tophalf.py
 python scripts/sweep_summary.py
 python scripts/analyze_fix.py
 python scripts/top_audit.py
+python scripts/alt_footings.py
 python scripts/indep_ranks.py
 python scripts/paper_numbers.py
 python scripts/make_results_figs.py

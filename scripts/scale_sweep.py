@@ -1,7 +1,7 @@
 """Scale sweep on cached embeddings: score of the official probe (LogisticRegression(max_iter=100), C=1) when every
 unit-length embedding is multiplied by c, for c in SCALES. Re-uses the independent probe implementation
 (indep_probe.py), whose unit-length scores match the benchmark's pipeline exactly. CPU only.
-Usage: scale_sweep.py OUT_JSONL MODEL_DIR[,MODEL_DIR...]"""
+Usage: scale_sweep.py OUT_JSONL MODEL_DIR[,MODEL_DIR...] [SCALES]"""
 import os
 import json
 import sys
@@ -18,6 +18,7 @@ exec(src, ns)  # load_cache, lookup, draws, unit, T7 (no execution of the main l
 import mteb  # noqa: E402
 
 SCALES = [0.03, 0.1, 0.3, 1.0, 3.0, 10.0, 30.0]
+if len(sys.argv) > 3: SCALES = [float(x) for x in sys.argv[3].split(",")]  # optional subset of scales
 tasks = {t.metadata.name: t for t in mteb.get_benchmark("MTEB(eng, v2)").tasks if t.metadata.name in ns["T7"]}
 data = {}
 for name, t in tasks.items():
