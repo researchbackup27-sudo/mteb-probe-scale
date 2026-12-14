@@ -1,0 +1,32 @@
+{
+ "top20": {
+  "n": 20,
+  "unnormalised_over_600M": 2,
+  "unnormalised_failed_to_load": 0,
+  "unnormalised_repository_code": 0,
+  "normalised": 15,
+  "unnormalised": 2,
+  "api": 3,
+  "unknown": 0
+ },
+ "top50": {
+  "n": 50,
+  "unnormalised_over_600M": 8,
+  "unnormalised_failed_to_load": 1,
+  "unnormalised_repository_code": 1,
+  "normalised": 28,
+  "unnormalised": 10,
+  "api": 6,
+  "unknown": 6
+ },
+ "top78": {
+  "n": 78,
+  "unnormalised_over_600M": 10,
+  "unnormalised_failed_to_load": 4,
+  "unnormalised_repository_code": 4,
+  "normalised": 36,
+  "unnormalised": 18,
+  "api": 10,
+  "unknown": 14
+ }
+}

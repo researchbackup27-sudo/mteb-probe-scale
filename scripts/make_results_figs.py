@@ -151,6 +151,8 @@ def fig_invariance(path, nat_path, name):
     nat, _, _ = rescore_frame(nat_path)
     piv = fx.pivot_table(index=["model", "task"], columns="arm", values="main")
     piv["default"] = [nat.loc[m, t] if (m in nat.index and t in nat.columns) else np.nan for m, t in piv.index]
+    keep = {x["model"] for x in json.load(open(f"{W}/analysis/results_tables.json"))["models"]}  # the re-scored models
+    piv = piv[[m in keep for m, t in piv.index]]
     fig, axes = plt.subplots(1, 2, figsize=(5.4, 2.7), sharex=True, sharey=True)
     for ax, (a, b, col, lab) in zip(axes, [("default", "default_x10", ORANGE, "Official probe"),
                                          ("std", "std_x10", VIOLET, "Standardised probe")]):

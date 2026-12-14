@@ -72,5 +72,42 @@
   "std_vs_unit": 0.903903903903904,
   "std_vs_native": 0.9669669669669669
  },
- "n_unitlike_excluded": 2
+ "n_unitlike_excluded": 2,
+ "invariance_cvC_per_task": {
+  "Banking77Classification": {
+   "max_abs_pp": 0.288961038961022,
+   "median_abs_pp": 0.04058441558442705,
+   "n": 8
+  },
+  "MTOPDomainClassification": {
+   "max_abs_pp": 0.8139534883720767,
+   "median_abs_pp": 0.3397172822617589,
+   "n": 8
+  },
+  "MassiveIntentClassification": {
+   "max_abs_pp": 0.3496973772696532,
+   "median_abs_pp": 0.13281775386683736,
+   "n": 8
+  },
+  "MassiveScenarioClassification": {
+   "max_abs_pp": 0.4606590450571657,
+   "median_abs_pp": 0.15635507733691156,
+   "n": 8
+  },
+  "ToxicConversationsClassification": {
+   "max_abs_pp": 7.700195312500002,
+   "median_abs_pp": 1.8334960937499978,
+   "n": 8
+  },
+  "TweetSentimentExtractionClassification": {
+   "max_abs_pp": 0.6989247311827818,
+   "median_abs_pp": 0.22212790039614627,
+   "n": 8
+  },
+  "AmazonCounterfactualClassification": {
+   "max_abs_pp": 1.8507462686567333,
+   "median_abs_pp": 0.8432835820895379,
+   "n": 8
+  }
+ }
 }

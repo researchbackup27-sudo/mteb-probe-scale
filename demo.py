@@ -8,7 +8,7 @@ the delta correction, the ranking statistics, the stability of swaps, the per-ta
 sweep and the standardised probe, then checks the implementation: closed forms against loops, scipy
 or a worked example, the rescaling identity with a negative control, and the invariance of the
 standardised probe.
-Runs on a laptop CPU in well under a minute. Every number printed comes from real fits.
+Runs on a CPU in well under a minute. Every number printed comes from real fits.
 
   [1/6] official and unit-length scores
   [2/6] ranking at the common footing

@@ -29,6 +29,9 @@ Code for:
   - `analyze_ranks.py`, `analyze_ranks_excl3.py`, `analyze_ranks_pl.py`: rankings, tau_b,
     swaps, stability of swaps and per-task tests (English, English without the three
     non-reproducing models, Polish).
+  - `analyze_ranks_pl_excl.py`: the Polish ranking without the models that do not reproduce.
+  - `top_audit.py`: normalisation status of the top of the official ranking.
+  - `paper_numbers.py`: the numbers quoted in the text, as LaTeX macros.
   - `results_tables.py`, `repro_tophalf.py`, `analyze_fix.py`, `scale_sweep.py`, `sweep_summary.py`,
     `release_versions.py`, `token_lengths.py`: the remaining tables and checks.
   - `make_results_figs.py`: the result figures.
@@ -43,14 +46,31 @@ pip install -r requirements.txt
 python demo.py
 ```
 
-The analysis scripts read and write `data/` (override with `MPS_DATA`); figures go to `figures/`
-(override with `MPS_FIGURES`). Scripts that produce a file take its path as the first argument, for
-example
-`python scripts/analyze_ranks.py data/rescore_unnormalized.jsonl`. `indep_probe.py`, `indep_ranks.py` and
-`scale_sweep.py` read the embedding cache that `rescore.py` writes under `data/emb_cache/`. Re-scoring a model
-(`python scripts/rescore.py out.jsonl <model> --tasks <task>`) downloads the model and the task data
-through `mteb`; for the Polish tasks add `--benchmark "MTEB(pol, v1)" --subset pl`.
-`release_versions.py` reads a local clone of the results repository (set `MTEB_RESULTS`).
+The analysis scripts read and write `data/` (override with `MPS_DATA`); figures go to `figures/` (override
+with `MPS_FIGURES`). To regenerate everything from the saved outputs, run from the repository root:
+
+```
+python scripts/analyze_ranks.py data/rescore_unnormalized.jsonl
+python scripts/analyze_ranks_excl3.py data/rescore_unnormalized.jsonl
+python scripts/analyze_ranks_pl.py data/rescore_pl.jsonl
+python scripts/analyze_ranks_pl_excl.py data/rescore_pl.jsonl
+python scripts/results_tables.py
+python scripts/repro_tophalf.py
+python scripts/sweep_summary.py
+python scripts/analyze_fix.py
+python scripts/top_audit.py
+python scripts/indep_ranks.py
+python scripts/paper_numbers.py
+python scripts/make_results_figs.py
+python scripts/module_check.py
+```
+
+`indep_ranks.py` uses the embedding cache when present and `data/indep_mean_norms.csv` otherwise. The
+encoding scripts (`rescore.py`, `fixarms.py`, `indep_probe.py`, `scale_sweep.py`) write and read the embedding
+cache under `data/emb_cache/`; scripts that produce a file take its path as the first argument. Re-scoring a model
+(`python scripts/rescore.py out.jsonl <model> --tasks <task>`) downloads the model and the task data through
+`mteb`; for the Polish tasks add `--benchmark "MTEB(pol, v1)" --subset pl`. `release_versions.py` reads a local
+clone of the results repository (set `MTEB_RESULTS`).
 
 ## Datasets
 

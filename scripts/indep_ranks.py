@@ -1,6 +1,7 @@
 """Second implementation of the ranking statistics. Uses only:
   - data/indep_all.jsonl (scores from indep_probe.py, which does not call the benchmark's evaluation code),
-  - data/official_scores.csv (official leaderboard values).
+  - data/official_scores.csv (official leaderboard values),
+  - the mean vector length of each model, read from the embedding cache or, without it, from data/indep_mean_norms.csv.
 Own implementations of the ranking, Kendall's tau-b and the discordant-pair count (no scipy).
 Unit-footing score per (model, task) = official + (unit - native), 7 non-IMDb tasks, population = models with all
 8 official scores. Prints tau-b, discordant pairs D, and the number of re-scored models whose own score changed."""
@@ -33,13 +34,15 @@ def model_dir(name):
 rescored = [m for m in population
             if all((a, t) in scores.get(model_dir(m), {}) for a in ("native", "unit") for t in T7)]
 import numpy as np  # noqa: E402
-def mean_norm(m):  # measured from the cached test vectors of Banking77 (independent of the rescoring log)
-    import json as _j
+def mean_norm(m):  # mean length of the cached Banking77 vectors; data/indep_mean_norms.csv holds the same values
+    import json as _j, csv as _c
     d = f"{W}/emb_cache/{model_dir(m)}/Banking77Classification"
-    dim = int(open(f"{d}/dimension").read().strip()); v = np.fromfile(f"{d}/vectors.npy", dtype=np.float32)
-    v = v[: (len(v) // dim) * dim].reshape(-1, dim)
-    rows = sorted(set(_j.load(open(f"{d}/index.json")).values()))  # only rows the index points to (file is preallocated)
-    return float(np.linalg.norm(v[rows], axis=1).mean())
+    if os.path.exists(f"{d}/dimension"):
+        dim = int(open(f"{d}/dimension").read().strip()); v = np.fromfile(f"{d}/vectors.npy", dtype=np.float32)
+        v = v[: (len(v) // dim) * dim].reshape(-1, dim)
+        rows = sorted(set(_j.load(open(f"{d}/index.json")).values()))  # only rows the index points to (file is preallocated)
+        return float(np.linalg.norm(v[rows], axis=1).mean())
+    return {r["model_dir"]: float(r["mean_norm_banking77"]) for r in _c.DictReader(open(f"{W}/indep_mean_norms.csv"))}[model_dir(m)]
 unit_in_practice = [m for m in rescored if abs(mean_norm(m) - 1) < 0.01]
 rescored = [m for m in rescored if m not in unit_in_practice]
 off_mean, new_mean = {}, {}

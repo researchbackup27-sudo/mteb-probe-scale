@@ -48,6 +48,11 @@ def tau(a, b):
 rep["kendall_within_rescored"] = {"native_vs_unit": tau("native", "unit"), "std_vs_unit": tau("std", "unit"),
                                   "std_vs_native": tau("std", "native")}
 rep["n_unitlike_excluded"] = len(unitlike)
+pt_cv = collections.defaultdict(list)
+for (mm, t), v in sc.items():
+    if "cvC" in v and "cvC_x10" in v and mm not in unitlike: pt_cv[t].append(abs(v["cvC_x10"] - v["cvC"]) * 100)
+if pt_cv:
+    rep["invariance_cvC_per_task"] = {t: {"max_abs_pp": max(v), "median_abs_pp": st.median(v), "n": len(v)} for t, v in pt_cv.items()}
 os.makedirs(f"{W}/analysis_fix", exist_ok=True)
 json.dump(rep, open(f"{W}/analysis_fix/fix_report.json", "w"), indent=1)
 print(json.dumps(rep, indent=1))
