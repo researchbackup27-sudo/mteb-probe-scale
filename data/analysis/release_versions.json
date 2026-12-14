@@ -1,0 +1,488 @@
+{
+ "summary": {
+  "AmazonCounterfactualClassification": {
+   "n_models": 37,
+   "version_of_first_listed_file": {
+    "1.18.0": 25,
+    "2.7.26": 1,
+    "1.38.39": 1,
+    "2.18.16": 1,
+    "1.36.8": 2,
+    "None": 2,
+    "1.34.2": 1,
+    "1.12.75": 2,
+    "1.34.26": 2
+   },
+   "n_external_dir": 2,
+   "n_multiple_files": 0
+  },
+  "ToxicConversationsClassification": {
+   "n_models": 37,
+   "version_of_first_listed_file": {
+    "1.18.0": 17,
+    "2.7.26": 1,
+    "2.26.17": 4,
+    "None": 5,
+    "1.38.39": 1,
+    "1.1.1.dev0": 1,
+    "2.18.16": 1,
+    "1.36.8": 2,
+    "1.34.2": 1,
+    "1.12.75": 2,
+    "1.34.26": 2
+   },
+   "n_external_dir": 5,
+   "n_multiple_files": 0
+  }
+ },
+ "per_model": {
+  "AmazonCounterfactualClassification": {
+   "Gameselo/STS-multilingual-mpnet-base-v2": [
+    {
+     "revision_dir": "449f917af30f590fc31f9ffb226c94f21a2f47b8",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "ManiacLabs/miniac-embed": [
+    {
+     "revision_dir": "43ad9517b300a0af652a339d4f5f83c1bc36e255",
+     "mteb_version": "2.7.26"
+    }
+   ],
+   "Mihaiii/Bulbasaur": [
+    {
+     "revision_dir": "6876f839e18ae36224049a41194a431953f08747",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "Mihaiii/Ivysaur": [
+    {
+     "revision_dir": "65914d976f45beb4bda7485c39d88865b4ce6554",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "Mihaiii/Venusaur": [
+    {
+     "revision_dir": "0dc817f0addbb7bab8feeeeaded538f9ffeb3419",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "Mihaiii/gte-micro-v4": [
+    {
+     "revision_dir": "78e1a4b348f8524c3ab2e3e3475788f5adb8c98f",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "MongoDB/mdbr-leaf-mt": [
+    {
+     "revision_dir": "66c47ba6d753efc208d54412b5af6c744a39a4df",
+     "mteb_version": "1.38.39"
+    }
+   ],
+   "Omartificial-Intelligence-Space/Arabert-all-nli-triplet-Matryoshka": [
+    {
+     "revision_dir": "d0361a36f6fe69febfc8550d0918abab174f6f30",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "Omartificial-Intelligence-Space/Arabic-MiniLM-L12-v2-all-nli-triplet": [
+    {
+     "revision_dir": "6916465c43b984e955aa6dc72851474f0128f428",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "Omartificial-Intelligence-Space/Arabic-all-nli-triplet-Matryoshka": [
+    {
+     "revision_dir": "1ca467cc576bd76666a4d21b24ee43afa914dd10",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "Omartificial-Intelligence-Space/Arabic-mpnet-base-all-nli-triplet": [
+    {
+     "revision_dir": "2628cb641e040f44328195fadcdfb58e6d5cffa7",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "Omartificial-Intelligence-Space/Marbert-all-nli-triplet-Matryoshka": [
+    {
+     "revision_dir": "ecf3274e164f057c4a3dd70691cae0265d87a9d0",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "WhereIsAI/UAE-Large-V1": [
+    {
+     "revision_dir": "369c368f70f16a613f19f5598d4f12d9f44235d4",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "consciousAI/cai-lunaris-text-embeddings": [
+    {
+     "revision_dir": "8332c464d13505968ff7a6e2213f36fd8730b4c7",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "deepfile/embedder-100p": [
+    {
+     "revision_dir": "aa02f08f11517977fbcdc94dc9dbf9a1ca152d9b",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "hotchpotch/bekko-static-embedding-v1": [
+    {
+     "revision_dir": "c18167b8f244c1bc6de21ce9b710bac8a29c4615",
+     "mteb_version": "2.18.16"
+    }
+   ],
+   "ibm-granite/granite-embedding-english-r2": [
+    {
+     "revision_dir": "6e7b8ce0e76270394ac4669ba4bbd7133b60b7f9",
+     "mteb_version": "1.36.8"
+    }
+   ],
+   "ibm-granite/granite-embedding-small-english-r2": [
+    {
+     "revision_dir": "54a8d2616a0844355a5164432d3f6dafb37b17a3",
+     "mteb_version": "1.36.8"
+    }
+   ],
+   "llmrails/ember-v1": [
+    {
+     "revision_dir": "external",
+     "mteb_version": null
+    }
+   ],
+   "malenia1/ternary-weight-embedding": [
+    {
+     "revision_dir": "a1208fb7f646647bb62639fd2e1eb6cc2ef3738e",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "minishlab/M2V_base_glove": [
+    {
+     "revision_dir": "38ebd7f10f71e67fa8db898290f92b82e9cfff2b",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "minishlab/M2V_base_glove_subword": [
+    {
+     "revision_dir": "5f4f5ca159b7321a8b39739bba0794fa0debddf4",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "minishlab/M2V_base_output": [
+    {
+     "revision_dir": "02460ae401a22b09d2c6652e23371398329551e2",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "mixedbread-ai/mxbai-embed-2d-large-v1": [
+    {
+     "revision_dir": "external",
+     "mteb_version": null
+    }
+   ],
+   "mixedbread-ai/mxbai-embed-large-v1": [
+    {
+     "revision_dir": "990580e27d329c7408b3741ecff85876e128e203",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "omarelshehy/arabic-english-sts-matryoshka": [
+    {
+     "revision_dir": "763d116fbe8bf7883c64635c862feeaa3768bb64",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "prdev/mini-gte": [
+    {
+     "revision_dir": "7fbe6f9b4cc42615e0747299f837ad7769025492",
+     "mteb_version": "1.34.2"
+    }
+   ],
+   "sdadas/mmlw-e5-base": [
+    {
+     "revision_dir": "f10628ed55b5ec400502aff439bd714a6da0af30",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "sdadas/mmlw-e5-large": [
+    {
+     "revision_dir": "5c143fb045ebed664fd85b43fc45155999eb110f",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "sdadas/mmlw-e5-small": [
+    {
+     "revision_dir": "ff1298cb6d997f18b794d2f3d73cad2ba2ad739a",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "sdadas/mmlw-roberta-base": [
+    {
+     "revision_dir": "0ac7f23f6c96af601fa6a17852bd08d5136d6365",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "sdadas/mmlw-roberta-large": [
+    {
+     "revision_dir": "b8058066a8de32d0737b3cd82d8b4f4108745af9",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2": [
+    {
+     "revision_dir": "bf3bf13ab40c3157080a7ab344c831b9ad18b5eb",
+     "mteb_version": "1.12.75"
+    }
+   ],
+   "sentence-transformers/paraphrase-multilingual-mpnet-base-v2": [
+    {
+     "revision_dir": "79f2382ceacceacdf38563d7c5d16b9ff8d725d6",
+     "mteb_version": "1.12.75"
+    }
+   ],
+   "sentence-transformers/static-retrieval-mrl-en-v1": [
+    {
+     "revision_dir": "f60985c706f192d45d218078e49e5a8b6f15283a",
+     "mteb_version": "1.34.26"
+    }
+   ],
+   "sentence-transformers/static-similarity-mrl-multilingual-v1": [
+    {
+     "revision_dir": "7264ea07c5365a11d7e6d87dbb6195889a13054f",
+     "mteb_version": "1.34.26"
+    }
+   ],
+   "silma-ai/silma-embeddding-matryoshka-v0.1": [
+    {
+     "revision_dir": "a520977a9542ebdb8a7206df6b7ff6977f1886ea",
+     "mteb_version": "1.18.0"
+    }
+   ]
+  },
+  "ToxicConversationsClassification": {
+   "Gameselo/STS-multilingual-mpnet-base-v2": [
+    {
+     "revision_dir": "449f917af30f590fc31f9ffb226c94f21a2f47b8",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "ManiacLabs/miniac-embed": [
+    {
+     "revision_dir": "43ad9517b300a0af652a339d4f5f83c1bc36e255",
+     "mteb_version": "2.7.26"
+    }
+   ],
+   "Mihaiii/Bulbasaur": [
+    {
+     "revision_dir": "6876f839e18ae36224049a41194a431953f08747",
+     "mteb_version": "2.26.17"
+    }
+   ],
+   "Mihaiii/Ivysaur": [
+    {
+     "revision_dir": "external",
+     "mteb_version": null
+    }
+   ],
+   "Mihaiii/Venusaur": [
+    {
+     "revision_dir": "0dc817f0addbb7bab8feeeeaded538f9ffeb3419",
+     "mteb_version": "2.26.17"
+    }
+   ],
+   "Mihaiii/gte-micro-v4": [
+    {
+     "revision_dir": "78e1a4b348f8524c3ab2e3e3475788f5adb8c98f",
+     "mteb_version": "2.26.17"
+    }
+   ],
+   "MongoDB/mdbr-leaf-mt": [
+    {
+     "revision_dir": "66c47ba6d753efc208d54412b5af6c744a39a4df",
+     "mteb_version": "1.38.39"
+    }
+   ],
+   "Omartificial-Intelligence-Space/Arabert-all-nli-triplet-Matryoshka": [
+    {
+     "revision_dir": "d0361a36f6fe69febfc8550d0918abab174f6f30",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "Omartificial-Intelligence-Space/Arabic-MiniLM-L12-v2-all-nli-triplet": [
+    {
+     "revision_dir": "6916465c43b984e955aa6dc72851474f0128f428",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "Omartificial-Intelligence-Space/Arabic-all-nli-triplet-Matryoshka": [
+    {
+     "revision_dir": "1ca467cc576bd76666a4d21b24ee43afa914dd10",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "Omartificial-Intelligence-Space/Arabic-mpnet-base-all-nli-triplet": [
+    {
+     "revision_dir": "2628cb641e040f44328195fadcdfb58e6d5cffa7",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "Omartificial-Intelligence-Space/Marbert-all-nli-triplet-Matryoshka": [
+    {
+     "revision_dir": "ecf3274e164f057c4a3dd70691cae0265d87a9d0",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "WhereIsAI/UAE-Large-V1": [
+    {
+     "revision_dir": "369c368f70f16a613f19f5598d4f12d9f44235d4",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "consciousAI/cai-lunaris-text-embeddings": [
+    {
+     "revision_dir": "8332c464d13505968ff7a6e2213f36fd8730b4c7",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "deepfile/embedder-100p": [
+    {
+     "revision_dir": "no_revision_available",
+     "mteb_version": "1.1.1.dev0"
+    }
+   ],
+   "hotchpotch/bekko-static-embedding-v1": [
+    {
+     "revision_dir": "c18167b8f244c1bc6de21ce9b710bac8a29c4615",
+     "mteb_version": "2.18.16"
+    }
+   ],
+   "ibm-granite/granite-embedding-english-r2": [
+    {
+     "revision_dir": "6e7b8ce0e76270394ac4669ba4bbd7133b60b7f9",
+     "mteb_version": "1.36.8"
+    }
+   ],
+   "ibm-granite/granite-embedding-small-english-r2": [
+    {
+     "revision_dir": "54a8d2616a0844355a5164432d3f6dafb37b17a3",
+     "mteb_version": "1.36.8"
+    }
+   ],
+   "llmrails/ember-v1": [
+    {
+     "revision_dir": "external",
+     "mteb_version": null
+    }
+   ],
+   "malenia1/ternary-weight-embedding": [
+    {
+     "revision_dir": "a1208fb7f646647bb62639fd2e1eb6cc2ef3738e",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "minishlab/M2V_base_glove": [
+    {
+     "revision_dir": "external",
+     "mteb_version": null
+    }
+   ],
+   "minishlab/M2V_base_glove_subword": [
+    {
+     "revision_dir": "external",
+     "mteb_version": null
+    }
+   ],
+   "minishlab/M2V_base_output": [
+    {
+     "revision_dir": "0b86653131492ba2a858911d5ccf84ae774b40f3",
+     "mteb_version": "2.26.17"
+    }
+   ],
+   "mixedbread-ai/mxbai-embed-2d-large-v1": [
+    {
+     "revision_dir": "external",
+     "mteb_version": null
+    }
+   ],
+   "mixedbread-ai/mxbai-embed-large-v1": [
+    {
+     "revision_dir": "990580e27d329c7408b3741ecff85876e128e203",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "omarelshehy/arabic-english-sts-matryoshka": [
+    {
+     "revision_dir": "763d116fbe8bf7883c64635c862feeaa3768bb64",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "prdev/mini-gte": [
+    {
+     "revision_dir": "7fbe6f9b4cc42615e0747299f837ad7769025492",
+     "mteb_version": "1.34.2"
+    }
+   ],
+   "sdadas/mmlw-e5-base": [
+    {
+     "revision_dir": "f10628ed55b5ec400502aff439bd714a6da0af30",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "sdadas/mmlw-e5-large": [
+    {
+     "revision_dir": "5c143fb045ebed664fd85b43fc45155999eb110f",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "sdadas/mmlw-e5-small": [
+    {
+     "revision_dir": "ff1298cb6d997f18b794d2f3d73cad2ba2ad739a",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "sdadas/mmlw-roberta-base": [
+    {
+     "revision_dir": "0ac7f23f6c96af601fa6a17852bd08d5136d6365",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "sdadas/mmlw-roberta-large": [
+    {
+     "revision_dir": "b8058066a8de32d0737b3cd82d8b4f4108745af9",
+     "mteb_version": "1.18.0"
+    }
+   ],
+   "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2": [
+    {
+     "revision_dir": "bf3bf13ab40c3157080a7ab344c831b9ad18b5eb",
+     "mteb_version": "1.12.75"
+    }
+   ],
+   "sentence-transformers/paraphrase-multilingual-mpnet-base-v2": [
+    {
+     "revision_dir": "79f2382ceacceacdf38563d7c5d16b9ff8d725d6",
+     "mteb_version": "1.12.75"
+    }
+   ],
+   "sentence-transformers/static-retrieval-mrl-en-v1": [
+    {
+     "revision_dir": "f60985c706f192d45d218078e49e5a8b6f15283a",
+     "mteb_version": "1.34.26"
+    }
+   ],
+   "sentence-transformers/static-similarity-mrl-multilingual-v1": [
+    {
+     "revision_dir": "7264ea07c5365a11d7e6d87dbb6195889a13054f",
+     "mteb_version": "1.34.26"
+    }
+   ],
+   "silma-ai/silma-embeddding-matryoshka-v0.1": [
+    {
+     "revision_dir": "a520977a9542ebdb8a7206df6b7ff6977f1886ea",
+     "mteb_version": "1.18.0"
+    }
+   ]
+  }
+ }
+}

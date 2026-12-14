@@ -1,0 +1,146 @@
+{
+ "Banking77Classification": {
+  "train": {
+   "n": 10003,
+   "max_tok": 102,
+   "p99_tok": 54,
+   "mean_tok": 16.434269719084273,
+   "n_over_2048": 0,
+   "n_over_4096": 0
+  },
+  "test": {
+   "n": 3080,
+   "max_tok": 84,
+   "p99_tok": 48,
+   "mean_tok": 15.238636363636363,
+   "n_over_2048": 0,
+   "n_over_4096": 0
+  }
+ },
+ "ImdbClassification": {
+  "train": {
+   "n": 25000,
+   "max_tok": 3527,
+   "p99_tok": 1265,
+   "mean_tok": 328.30844,
+   "n_over_2048": 7,
+   "n_over_4096": 0
+  },
+  "test": {
+   "n": 25000,
+   "max_tok": 3221,
+   "p99_tok": 1257,
+   "mean_tok": 320.65324,
+   "n_over_2048": 4,
+   "n_over_4096": 0
+  }
+ },
+ "MTOPDomainClassification": {
+  "train": {
+   "n": 15667,
+   "max_tok": 49,
+   "p99_tok": 25,
+   "mean_tok": 11.053743537371545,
+   "n_over_2048": 0,
+   "n_over_4096": 0
+  },
+  "test": {
+   "n": 4386,
+   "max_tok": 34,
+   "p99_tok": 24,
+   "mean_tok": 11.120383036935705,
+   "n_over_2048": 0,
+   "n_over_4096": 0
+  }
+ },
+ "MassiveIntentClassification": {
+  "train": {
+   "n": 11514,
+   "max_tok": 42,
+   "p99_tok": 23,
+   "mean_tok": 9.97186034392913,
+   "n_over_2048": 0,
+   "n_over_4096": 0
+  },
+  "test": {
+   "n": 2974,
+   "max_tok": 68,
+   "p99_tok": 22,
+   "mean_tok": 9.86079354404842,
+   "n_over_2048": 0,
+   "n_over_4096": 0
+  }
+ },
+ "MassiveScenarioClassification": {
+  "train": {
+   "n": 11514,
+   "max_tok": 42,
+   "p99_tok": 23,
+   "mean_tok": 9.97186034392913,
+   "n_over_2048": 0,
+   "n_over_4096": 0
+  },
+  "test": {
+   "n": 2974,
+   "max_tok": 68,
+   "p99_tok": 22,
+   "mean_tok": 9.86079354404842,
+   "n_over_2048": 0,
+   "n_over_4096": 0
+  }
+ },
+ "ToxicConversationsClassification": {
+  "train": {
+   "n": 50000,
+   "max_tok": 1343,
+   "p99_tok": 260,
+   "mean_tok": 75.22864,
+   "n_over_2048": 0,
+   "n_over_4096": 0
+  },
+  "test": {
+   "n": 2048,
+   "max_tok": 408,
+   "p99_tok": 263,
+   "mean_tok": 73.01806640625,
+   "n_over_2048": 0,
+   "n_over_4096": 0
+  }
+ },
+ "TweetSentimentExtractionClassification": {
+  "train": {
+   "n": 27481,
+   "max_tok": 85,
+   "p99_tok": 46,
+   "mean_tok": 21.829554965248718,
+   "n_over_2048": 0,
+   "n_over_4096": 0
+  },
+  "test": {
+   "n": 3534,
+   "max_tok": 75,
+   "p99_tok": 46,
+   "mean_tok": 21.664402942840972,
+   "n_over_2048": 0,
+   "n_over_4096": 0
+  }
+ },
+ "AmazonCounterfactualClassification": {
+  "train": {
+   "n": 4018,
+   "max_tok": 134,
+   "p99_tok": 79,
+   "mean_tok": 28.04255848680936,
+   "n_over_2048": 0,
+   "n_over_4096": 0
+  },
+  "test": {
+   "n": 670,
+   "max_tok": 126,
+   "p99_tok": 74,
+   "mean_tok": 27.752238805970148,
+   "n_over_2048": 0,
+   "n_over_4096": 0
+  }
+ }
+}

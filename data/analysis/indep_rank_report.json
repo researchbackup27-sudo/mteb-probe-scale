@@ -1,0 +1,12 @@
+{
+ "n_population": 254,
+ "n_rescored": 37,
+ "unit_in_practice": [
+  "hotchpotch/bekko-embedding-v1-a25m",
+  "hotchpotch/bekko-embedding-v1-a8m"
+ ],
+ "kendall_tau_b": 0.9554946935980828,
+ "discordant_pairs": 715,
+ "concordant_pairs": 31416,
+ "rescored_with_changed_score": 37
+}

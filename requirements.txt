@@ -1,0 +1,9 @@
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.5
+# scripts/ only (the module and demo need the three lines above)
+pandas>=2.0
+matplotlib>=3.8
+mteb==2.28.6
+transformers>=4.40
+huggingface_hub>=0.23

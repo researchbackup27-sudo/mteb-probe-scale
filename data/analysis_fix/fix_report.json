@@ -1,0 +1,76 @@
+{
+ "invariance_official": {
+  "n_models": 37,
+  "n_cells": 259,
+  "median_abs_pp": 0.8170813718897052,
+  "max_abs_pp": 10.893554687500007,
+  "median_pp": -0.7363819771351698
+ },
+ "invariance_std": {
+  "n_models": 37,
+  "n_cells": 259,
+  "median_abs_pp": 0.0,
+  "max_abs_pp": 0.08069939475454091,
+  "median_pp": 0.0
+ },
+ "invariance_cvC": {
+  "n_models": 8,
+  "n_cells": 56,
+  "median_abs_pp": 0.27112726381771646,
+  "max_abs_pp": 7.700195312500002,
+  "median_pp": 0.15635507733691156
+ },
+ "cost": {
+  "n_models": 37,
+  "std_minus_native_mean7_median_pp": -0.37262706504957066,
+  "std_minus_native_range": [
+   -1.0996280058613763,
+   0.9868740649407215
+  ],
+  "std_minus_unit_mean7_median_pp": 1.5315878076292648,
+  "n_std_below_native": 30
+ },
+ "cost_per_task_std_minus_native": {
+  "Banking77Classification": {
+   "median_pp": -0.2597402597402487,
+   "n_negative": 31,
+   "n": 37
+  },
+  "MTOPDomainClassification": {
+   "median_pp": -0.10031919744641904,
+   "n_negative": 29,
+   "n": 37
+  },
+  "MassiveIntentClassification": {
+   "median_pp": -0.5850706119704174,
+   "n_negative": 31,
+   "n": 37
+  },
+  "MassiveScenarioClassification": {
+   "median_pp": -0.49428379287155266,
+   "n_negative": 30,
+   "n": 37
+  },
+  "ToxicConversationsClassification": {
+   "median_pp": -0.390625,
+   "n_negative": 32,
+   "n": 37
+  },
+  "TweetSentimentExtractionClassification": {
+   "median_pp": -0.6904357668364391,
+   "n_negative": 31,
+   "n": 37
+  },
+  "AmazonCounterfactualClassification": {
+   "median_pp": -0.28358208955223674,
+   "n_negative": 27,
+   "n": 37
+  }
+ },
+ "kendall_within_rescored": {
+  "native_vs_unit": 0.8888888888888888,
+  "std_vs_unit": 0.903903903903904,
+  "std_vs_native": 0.9669669669669669
+ },
+ "n_unitlike_excluded": 2
+}

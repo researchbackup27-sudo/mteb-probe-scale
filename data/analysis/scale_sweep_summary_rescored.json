@@ -1,0 +1,90 @@
+{
+ "n_models": 29,
+ "models": [
+  "Mihaiii/Bulbasaur",
+  "Mihaiii/Ivysaur",
+  "Mihaiii/Venusaur",
+  "Mihaiii/gte-micro-v4",
+  "MongoDB/mdbr-leaf-mt",
+  "Omartificial-Intelligence-Space/Arabert-all-nli-triplet-Matryoshka",
+  "Omartificial-Intelligence-Space/Arabic-MiniLM-L12-v2-all-nli-triplet",
+  "Omartificial-Intelligence-Space/Arabic-mpnet-base-all-nli-triplet",
+  "Omartificial-Intelligence-Space/Marbert-all-nli-triplet-Matryoshka",
+  "WhereIsAI/UAE-Large-V1",
+  "consciousAI/cai-lunaris-text-embeddings",
+  "ibm-granite/granite-embedding-english-r2",
+  "ibm-granite/granite-embedding-small-english-r2",
+  "llmrails/ember-v1",
+  "malenia1/ternary-weight-embedding",
+  "minishlab/M2V_base_glove",
+  "minishlab/M2V_base_glove_subword",
+  "minishlab/M2V_base_output",
+  "mixedbread-ai/mxbai-embed-2d-large-v1",
+  "mixedbread-ai/mxbai-embed-large-v1",
+  "prdev/mini-gte",
+  "sdadas/mmlw-e5-base",
+  "sdadas/mmlw-e5-large",
+  "sdadas/mmlw-e5-small",
+  "sdadas/mmlw-roberta-base",
+  "sdadas/mmlw-roberta-large",
+  "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+  "silma-ai/silma-embeddding-matryoshka-v0.1"
+ ],
+ "Banking77Classification": {
+  "median_x0.03": -71.23051948051946,
+  "median_x0.1": -8.649350649350644,
+  "median_x10.0": 7.558441558441558,
+  "n_better_at_x10": 29,
+  "median_x30.0": 7.292207792207805
+ },
+ "MTOPDomainClassification": {
+  "median_x0.03": -8.105335157318748,
+  "median_x0.1": -2.5125398996808173,
+  "median_x10.0": 1.0784313725490193,
+  "n_better_at_x10": 27,
+  "median_x30.0": 0.9781121751026092
+ },
+ "MassiveIntentClassification": {
+  "median_x0.03": -47.286482851378594,
+  "median_x0.1": -4.270342972427713,
+  "median_x10.0": 5.094149293880292,
+  "n_better_at_x10": 29,
+  "median_x30.0": 4.377942165433762
+ },
+ "MassiveScenarioClassification": {
+  "median_x0.03": -17.952252858103563,
+  "median_x0.1": -3.658372562205784,
+  "median_x10.0": 3.2885003362474663,
+  "n_better_at_x10": 29,
+  "median_x30.0": 2.4579690652319925
+ },
+ "ToxicConversationsClassification": {
+  "median_x0.03": -18.75,
+  "median_x0.1": 0.01464843750001421,
+  "median_x10.0": -0.5517578124999929,
+  "n_better_at_x10": 8,
+  "median_x30.0": -0.8203124999999929
+ },
+ "TweetSentimentExtractionClassification": {
+  "median_x0.03": -3.5455574419920666,
+  "median_x0.1": -0.7979626485568758,
+  "median_x10.0": -1.895868704018099,
+  "n_better_at_x10": 2,
+  "median_x30.0": -2.5183927560837702
+ },
+ "AmazonCounterfactualClassification": {
+  "median_x0.03": -17.04477611940301,
+  "median_x0.1": -0.7164179104477597,
+  "median_x10.0": 0.7611940298507562,
+  "n_better_at_x10": 22,
+  "median_x30.0": 0.35820895522387275
+ },
+ "mean7": {
+  "median_x0.03": -26.77016715311744,
+  "median_x0.1": -3.278520785103388,
+  "median_x10.0": 2.4378510098882424,
+  "n_better_at_x10": 29,
+  "median_x30.0": 2.13283132159346
+ }
+}

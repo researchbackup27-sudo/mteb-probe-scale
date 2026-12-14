@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/emb_cache/
+data/mteb_cache/
+data/rescore_results/
+figures/

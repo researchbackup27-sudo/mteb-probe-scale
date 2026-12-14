@@ -1,0 +1,57 @@
+{
+ "Banking77Classification": {
+  "cells": 37,
+  "within_0.5pp": 0.918918918918919,
+  "within_0.01pp": 0.6216216216216216,
+  "median_abs_pp": 0.003288311688298684,
+  "within_0.5pp_excl3": 1.0
+ },
+ "MTOPDomainClassification": {
+  "cells": 37,
+  "within_0.5pp": 0.918918918918919,
+  "within_0.01pp": 0.7567567567567568,
+  "median_abs_pp": 0.004559963520289756,
+  "within_0.5pp_excl3": 1.0
+ },
+ "MassiveIntentClassification": {
+  "cells": 37,
+  "within_0.5pp": 0.918918918918919,
+  "within_0.01pp": 0.5675675675675675,
+  "median_abs_pp": 0.006701479488913087,
+  "within_0.5pp_excl3": 1.0
+ },
+ "MassiveScenarioClassification": {
+  "cells": 37,
+  "within_0.5pp": 0.918918918918919,
+  "within_0.01pp": 0.5675675675675675,
+  "median_abs_pp": 0.006724949562875171,
+  "within_0.5pp_excl3": 1.0
+ },
+ "ToxicConversationsClassification": {
+  "cells": 37,
+  "within_0.5pp": 0.8108108108108109,
+  "within_0.01pp": 0.6756756756756757,
+  "median_abs_pp": 0.004879687499992347,
+  "within_0.5pp_excl3": 0.8823529411764706
+ },
+ "TweetSentimentExtractionClassification": {
+  "cells": 37,
+  "within_0.5pp": 0.918918918918919,
+  "within_0.01pp": 0.4864864864864865,
+  "median_abs_pp": 0.011298585172608844,
+  "within_0.5pp_excl3": 1.0
+ },
+ "AmazonCounterfactualClassification": {
+  "cells": 37,
+  "within_0.5pp": 0.40540540540540543,
+  "within_0.01pp": 0.05405405405405406,
+  "median_abs_pp": 0.6749955223880555,
+  "within_0.5pp_excl3": 0.4411764705882353
+ },
+ "all": {
+  "cells": 259,
+  "within_0.5pp": 0.8301158301158301,
+  "within_0.01pp": 0.5328185328185329,
+  "within_0.5pp_excl3": 0.9033613445378151
+ }
+}

@@ -1,0 +1,92 @@
+[
+ {
+  "model": "prdev/mini-gte",
+  "official": 79,
+  "unit": 81,
+  "norm": 16.83390235900879,
+  "change": -0.47616446983593796,
+  "off_mean": 78.70437142857143,
+  "unit_mean": 78.2282069587355
+ },
+ {
+  "model": "llmrails/ember-v1",
+  "official": 82,
+  "unit": 94,
+  "norm": 18.332585743495397,
+  "change": -1.1382385978310983,
+  "off_mean": 78.26186158580123,
+  "unit_mean": 77.12362298797014
+ },
+ {
+  "model": "sdadas/mmlw-roberta-large",
+  "official": 85,
+  "unit": 136,
+  "norm": 19.557607786996023,
+  "change": -3.9488927439393695,
+  "off_mean": 77.97487857142856,
+  "unit_mean": 74.0259858274892
+ },
+ {
+  "model": "sdadas/mmlw-e5-large",
+  "official": 86,
+  "unit": 122,
+  "norm": 19.968208176749094,
+  "change": -2.983183887422103,
+  "off_mean": 77.90869999999998,
+  "unit_mean": 74.92551611257788
+ },
+ {
+  "model": "mixedbread-ai/mxbai-embed-large-v1",
+  "official": 95,
+  "unit": 109,
+  "norm": 18.166067259652273,
+  "change": -1.4609506368177927,
+  "off_mean": 77.23688938758477,
+  "unit_mean": 75.77593875076697
+ },
+ {
+  "model": "WhereIsAI/UAE-Large-V1",
+  "official": 96,
+  "unit": 106,
+  "norm": 18.459158761160715,
+  "change": -1.297974656586165,
+  "off_mean": 77.20664727910153,
+  "unit_mean": 75.90867262251535
+ },
+ {
+  "model": "sdadas/mmlw-e5-base",
+  "official": 101,
+  "unit": 134,
+  "norm": 16.467151505606516,
+  "change": -2.7215655053129506,
+  "off_mean": 76.91757142857142,
+  "unit_mean": 74.19600592325847
+ },
+ {
+  "model": "mixedbread-ai/mxbai-embed-2d-large-v1",
+  "official": 104,
+  "unit": 129,
+  "norm": 16.641335487365723,
+  "change": -2.4133650553352815,
+  "off_mean": 76.76090786068261,
+  "unit_mean": 74.34754280534733
+ },
+ {
+  "model": "sdadas/mmlw-roberta-base",
+  "official": 105,
+  "unit": 163,
+  "norm": 15.827343736376081,
+  "change": -4.1715503020701705,
+  "off_mean": 76.74893571428572,
+  "unit_mean": 72.57738541221555
+ },
+ {
+  "model": "sdadas/mmlw-e5-small",
+  "official": 123,
+  "unit": 178,
+  "norm": 9.273625101361956,
+  "change": -3.8327182516020075,
+  "off_mean": 75.35945000000001,
+  "unit_mean": 71.52673174839799
+ }
+]
