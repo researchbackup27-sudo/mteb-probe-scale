@@ -49,6 +49,8 @@ for c in SC:
                                 "n_pairs_swapped": disc, "rescored_down": int((d[res_idx] < 0).sum()),
                                 "rescored_up": int((d[res_idx] > 0).sum()), "max_abs_move": int(np.abs(d).max()),
                                 "median_mean7_change_rescored": float(np.median((u - o)[res_idx])),
+                                "normalized_loss_q75": float(np.percentile(-np.delete(u - o, res_idx), 75)) if len(subset) > len(res_idx) else None,
+                                "normalized_loss_max": float(np.max(-np.delete(u - o, res_idx))) if len(subset) > len(res_idx) else None,
                                 "median_mean7_change_normalized": float(np.median(np.delete(u - o, res_idx))) if len(subset) > len(res_idx) else None}
 res_idx = [k for k, m in enumerate(subset) if m in rescored]
 for c in (0.1, 10.0):

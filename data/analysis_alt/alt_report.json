@@ -11,6 +11,8 @@
    "rescored_up": 24,
    "max_abs_move": 90,
    "median_mean7_change_rescored": -0.05074613884016976,
+   "normalized_loss_q75": 0.09958621617468788,
+   "normalized_loss_max": 0.29894001795721825,
    "median_mean7_change_normalized": -0.028658298376999347,
    "rescored_same_direction_as_unit": 21
   },
@@ -22,6 +24,8 @@
    "rescored_up": 8,
    "max_abs_move": 28,
    "median_mean7_change_rescored": -0.02149863569691457,
+   "normalized_loss_q75": 1.6696282991723876e-06,
+   "normalized_loss_max": 0.00011335024717351594,
    "median_mean7_change_normalized": 0.0
   },
   "10.0": {
@@ -32,6 +36,8 @@
    "rescored_up": 5,
    "max_abs_move": 41,
    "median_mean7_change_rescored": 0.0007681690266924113,
+   "normalized_loss_q75": -0.009389108796480361,
+   "normalized_loss_max": 0.011858886967583415,
    "median_mean7_change_normalized": 0.01771045298805185,
    "rescored_same_direction_as_unit": 34
   }
