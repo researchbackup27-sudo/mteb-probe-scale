@@ -1,0 +1,992 @@
+{
+ "n_population": 254,
+ "models": [
+  {
+   "model": "ai-sage/Giga-Embeddings-instruct",
+   "dtype": "bfloat16",
+   "norm": 34.95456314086914,
+   "official_mean": 89.92652857142856,
+   "rank_official": 13,
+   "rank_raw": 13,
+   "rank_unit": 14,
+   "mean": {
+    "native": 89.87440696437777,
+    "unit": 89.81386352058543,
+    "x0.1": 90.21607760308028,
+    "x10": 89.71780257906356,
+    "std": 89.76492890244711,
+    "std_x10": 89.76452466604967
+   },
+   "n_raw_ok": 5,
+   "n_unit_ok": 6,
+   "n_either_ok": 7,
+   "n_closer_unit_exact": 3,
+   "n_closer_raw_exact": 2,
+   "std_x10_max_change": 0.0028296547821105023,
+   "raw_x10_max_change": 0.4216185625353641,
+   "cells": {
+    "Banking77": {
+     "official": 90.7338,
+     "raw": 91.42207792207792,
+     "unit": 90.72402597402596,
+     "raw_diff": 0.6882779220779156,
+     "unit_diff": -0.009774025974039091,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": true
+    },
+    "MTOPDomain": {
+     "official": 98.7779,
+     "raw": 98.76196990424077,
+     "unit": 98.78248974008207,
+     "raw_diff": -0.015930095759230767,
+     "unit_diff": 0.004589740082067806,
+     "imported": false,
+     "raw_ok": true,
+     "unit_ok": true
+    },
+    "MassiveIntent": {
+     "official": 86.846,
+     "raw": 86.85608607935441,
+     "unit": 85.8002689979825,
+     "raw_diff": 0.010086079354408639,
+     "unit_diff": -1.0457310020175044,
+     "imported": false,
+     "raw_ok": true,
+     "unit_ok": false
+    },
+    "MassiveScenario": {
+     "official": 91.77539999999999,
+     "raw": 91.74512441156692,
+     "unit": 92.00739744451919,
+     "raw_diff": -0.030275588433070766,
+     "unit_diff": 0.23199744451919457,
+     "imported": false,
+     "raw_ok": true,
+     "unit_ok": true
+    },
+    "ToxicConversations": {
+     "official": 90.2002,
+     "raw": 89.9462890625,
+     "unit": 90.25390625,
+     "raw_diff": -0.25391093749999527,
+     "unit_diff": 0.05370625000000473,
+     "imported": false,
+     "raw_ok": true,
+     "unit_ok": true
+    },
+    "TweetSentimentExtraction": {
+     "official": 77.0628,
+     "raw": 76.553480475382,
+     "unit": 77.05432937181665,
+     "raw_diff": -0.5093195246179931,
+     "unit_diff": -0.008470628183346207,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": true
+    },
+    "AmazonCounterfactual": {
+     "official": 94.08959999999999,
+     "raw": 93.83582089552237,
+     "unit": 94.07462686567163,
+     "raw_diff": -0.25377910447761565,
+     "unit_diff": -0.014973134328357673,
+     "imported": false,
+     "raw_ok": true,
+     "unit_ok": true
+    }
+   }
+  },
+  {
+   "model": "Salesforce/SFR-Embedding-2_R",
+   "dtype": "float16",
+   "norm": 348.8277587890625,
+   "official_mean": 89.64393331399613,
+   "rank_official": 17,
+   "rank_raw": 15,
+   "rank_unit": 23,
+   "mean": {
+    "native": 89.81623336771369,
+    "unit": 89.35708676734839,
+    "x0.1": 89.98192612126908,
+    "x10": 88.9863430930338,
+    "std": 89.83498793658086,
+    "std_x10": 89.83642258810004
+   },
+   "n_raw_ok": 5,
+   "n_unit_ok": 5,
+   "n_either_ok": 7,
+   "n_closer_unit_exact": 3,
+   "n_closer_raw_exact": 2,
+   "std_x10_max_change": 0.014925373134311304,
+   "raw_x10_max_change": 4.70454545454545,
+   "cells": {
+    "Banking77": {
+     "official": 90.02272727272727,
+     "raw": 90.00974025974025,
+     "unit": 86.80844155844156,
+     "raw_diff": -0.012987012987011326,
+     "unit_diff": -3.214285714285708,
+     "imported": true,
+     "raw_ok": true,
+     "unit_ok": false
+    },
+    "MTOPDomain": {
+     "official": 98.6275,
+     "raw": 98.5795713634291,
+     "unit": 98.62745098039215,
+     "raw_diff": -0.04792863657090152,
+     "unit_diff": -4.901960784309267e-05,
+     "imported": false,
+     "raw_ok": true,
+     "unit_ok": true
+    },
+    "MassiveIntent": {
+     "official": 84.21654337592469,
+     "raw": 85.94149293880295,
+     "unit": 84.21990585070611,
+     "raw_diff": 1.7249495628782654,
+     "unit_diff": 0.003362474781425817,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": true
+    },
+    "MassiveScenario": {
+     "official": 91.5064,
+     "raw": 90.60524546065905,
+     "unit": 91.51311365164763,
+     "raw_diff": -0.9011545393409506,
+     "unit_diff": 0.006713651647629604,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": true
+    },
+    "ToxicConversations": {
+     "official": 90.8251953125,
+     "raw": 91.1328125,
+     "unit": 90.869140625,
+     "raw_diff": 0.3076171875,
+     "unit_diff": 0.0439453125,
+     "imported": false,
+     "raw_ok": true,
+     "unit_ok": true
+    },
+    "TweetSentimentExtraction": {
+     "official": 79.69722693831352,
+     "raw": 79.72835314091681,
+     "unit": 80.99886813808716,
+     "raw_diff": 0.031126202603289244,
+     "unit_diff": 1.3016411997736412,
+     "imported": true,
+     "raw_ok": true,
+     "unit_ok": false
+    },
+    "AmazonCounterfactual": {
+     "official": 92.61194029850745,
+     "raw": 92.71641791044776,
+     "unit": 92.46268656716418,
+     "raw_diff": 0.10447761194031102,
+     "unit_diff": -0.14925373134326492,
+     "imported": false,
+     "raw_ok": true,
+     "unit_ok": true
+    }
+   }
+  },
+  {
+   "model": "GeoGPT-Research-Project/GeoEmbedding",
+   "dtype": "bfloat16",
+   "norm": 284.59912109375,
+   "official_mean": 89.32632857142858,
+   "rank_official": 25,
+   "rank_raw": 39,
+   "rank_unit": 25,
+   "mean": {
+    "native": 87.61090966310346,
+    "unit": 89.33017685220895,
+    "x0.1": 88.98572866841378,
+    "x10": 86.27318408120333,
+    "std": 89.02586814215128,
+    "std_x10": 89.02586814215128
+   },
+   "n_raw_ok": 1,
+   "n_unit_ok": 7,
+   "n_either_ok": 7,
+   "n_closer_unit_exact": 7,
+   "n_closer_raw_exact": 0,
+   "std_x10_max_change": 0.0,
+   "raw_x10_max_change": 3.567585743106938,
+   "cells": {
+    "Banking77": {
+     "official": 92.1916,
+     "raw": 91.58441558441558,
+     "unit": 92.17532467532467,
+     "raw_diff": -0.6071844155844133,
+     "unit_diff": -0.01627532467531978,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": true
+    },
+    "MTOPDomain": {
+     "official": 98.4086,
+     "raw": 98.58413132694939,
+     "unit": 98.41085271317829,
+     "raw_diff": 0.17553132694938256,
+     "unit_diff": 0.002252713178279464,
+     "imported": false,
+     "raw_ok": true,
+     "unit_ok": true
+    },
+    "MassiveIntent": {
+     "official": 85.54469999999999,
+     "raw": 84.63685272360458,
+     "unit": 85.55144586415602,
+     "raw_diff": -0.9078472763954153,
+     "unit_diff": 0.006745864156030734,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": true
+    },
+    "MassiveScenario": {
+     "official": 90.3968,
+     "raw": 89.37794216543375,
+     "unit": 90.38668459986552,
+     "raw_diff": -1.0188578345662478,
+     "unit_diff": -0.010115400134480979,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": true
+    },
+    "ToxicConversations": {
+     "official": 84.5605,
+     "raw": 76.728515625,
+     "unit": 84.580078125,
+     "raw_diff": -7.831984375000005,
+     "unit_diff": 0.01957812499999534,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": true
+    },
+    "TweetSentimentExtraction": {
+     "official": 77.2269,
+     "raw": 76.08092812676854,
+     "unit": 77.26655348047538,
+     "raw_diff": -1.1459718732314599,
+     "unit_diff": 0.039653480475379865,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": true
+    },
+    "AmazonCounterfactual": {
+     "official": 96.95519999999999,
+     "raw": 96.28358208955223,
+     "unit": 96.94029850746269,
+     "raw_diff": -0.6716179104477646,
+     "unit_diff": -0.014901492537305217,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": true
+    }
+   }
+  },
+  {
+   "model": "BAAI/bge-en-icl",
+   "dtype": "float16",
+   "norm": 252.64010620117188,
+   "official_mean": 89.24166739947059,
+   "rank_official": 27,
+   "rank_raw": 67,
+   "rank_unit": 69,
+   "mean": {
+    "native": 81.158692241248,
+    "unit": 80.2026187051675,
+    "x0.1": 81.77464937177399,
+    "x10": 79.77111600108854,
+    "std": 81.72151364771979,
+    "std_x10": 81.72151364771979
+   },
+   "n_raw_ok": 0,
+   "n_unit_ok": 0,
+   "n_either_ok": 0,
+   "n_closer_unit_exact": 0,
+   "n_closer_raw_exact": 0,
+   "std_x10_max_change": 0.0,
+   "raw_x10_max_change": 4.441829186281121,
+   "cells": {
+    "Banking77": {
+     "official": 91.48701298701299,
+     "raw": 90.06818181818183,
+     "unit": 88.62337662337663,
+     "raw_diff": -1.4188311688311614,
+     "unit_diff": -2.8636363636363598,
+     "imported": true,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "MTOPDomain": {
+     "official": 98.42225262197901,
+     "raw": 95.83675330597356,
+     "unit": 95.29183766529867,
+     "raw_diff": -2.5854993160054534,
+     "unit_diff": -3.1304149566803403,
+     "imported": true,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "MassiveIntent": {
+     "official": 82.92535305985204,
+     "raw": 76.85608607935441,
+     "unit": 74.226630800269,
+     "raw_diff": -6.0692669804976305,
+     "unit_diff": -8.698722259583036,
+     "imported": true,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "MassiveScenario": {
+     "official": 85.60188298587758,
+     "raw": 79.81506388702083,
+     "unit": 76.01546738399463,
+     "raw_diff": -5.786819098856753,
+     "unit_diff": -9.586415601882948,
+     "imported": true,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "ToxicConversations": {
+     "official": 93.173828125,
+     "raw": 75.4638671875,
+     "unit": 74.98046875,
+     "raw_diff": -17.7099609375,
+     "unit_diff": -18.193359375,
+     "imported": true,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "TweetSentimentExtraction": {
+     "official": 79.9320882852292,
+     "raw": 68.22014714204867,
+     "unit": 69.1312959818902,
+     "raw_diff": -11.711941143180525,
+     "unit_diff": -10.800792303338994,
+     "imported": true,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "AmazonCounterfactual": {
+     "official": 93.1492537313433,
+     "raw": 81.8507462686567,
+     "unit": 83.14925373134328,
+     "raw_diff": -11.298507462686587,
+     "unit_diff": -10.000000000000014,
+     "imported": true,
+     "raw_ok": false,
+     "unit_ok": false
+    }
+   }
+  },
+  {
+   "model": "annamodels/LGAI-Embedding-Preview",
+   "dtype": "float16",
+   "norm": 246.74298095703125,
+   "official_mean": 88.99294285714285,
+   "rank_official": 30,
+   "rank_raw": 69,
+   "rank_unit": 75,
+   "mean": {
+    "native": 80.05716629751429,
+    "unit": 79.46285825811194,
+    "x0.1": 80.78219440311223,
+    "x10": 78.8616843788066,
+    "std": 80.82627647162168,
+    "std_x10": 80.82668070801914
+   },
+   "n_raw_ok": 0,
+   "n_unit_ok": 0,
+   "n_either_ok": 0,
+   "n_closer_unit_exact": 0,
+   "n_closer_raw_exact": 0,
+   "std_x10_max_change": 0.0028296547821105023,
+   "raw_x10_max_change": 4.761264290517808,
+   "cells": {
+    "Banking77": {
+     "official": 91.3766,
+     "raw": 89.97077922077924,
+     "unit": 88.93831168831167,
+     "raw_diff": -1.405820779220761,
+     "unit_diff": -2.438288311688325,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "MTOPDomain": {
+     "official": 98.2467,
+     "raw": 96.29730962152303,
+     "unit": 95.92567259461924,
+     "raw_diff": -1.949390378476977,
+     "unit_diff": -2.321027405380761,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "MassiveIntent": {
+     "official": 82.3974,
+     "raw": 77.85137861466038,
+     "unit": 76.15332885003363,
+     "raw_diff": -4.546021385339628,
+     "unit_diff": -6.2440711499663735,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "MassiveScenario": {
+     "official": 85.4136,
+     "raw": 80.56153328850033,
+     "unit": 78.51714862138535,
+     "raw_diff": -4.852066711499674,
+     "unit_diff": -6.896451378614657,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "ToxicConversations": {
+     "official": 92.7588,
+     "raw": 71.5087890625,
+     "unit": 71.2939453125,
+     "raw_diff": -21.250010937499994,
+     "unit_diff": -21.464854687499994,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "TweetSentimentExtraction": {
+     "official": 79.5784,
+     "raw": 66.06112054329371,
+     "unit": 66.79966044142614,
+     "raw_diff": -13.51727945670629,
+     "unit_diff": -12.77873955857386,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "AmazonCounterfactual": {
+     "official": 93.1791,
+     "raw": 78.14925373134328,
+     "unit": 78.61194029850746,
+     "raw_diff": -15.029846268656726,
+     "unit_diff": -14.567159701492542,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": false
+    }
+   }
+  },
+  {
+   "model": "NovaSearch/stella_en_1.5B_v5",
+   "dtype": "float32",
+   "norm": 54.820396423339844,
+   "official_mean": 88.33817431806847,
+   "rank_official": 35,
+   "rank_raw": 38,
+   "rank_unit": 38,
+   "mean": {
+    "native": 87.8439180152941,
+    "unit": 87.84808311793329,
+    "x0.1": 88.47193902973504,
+    "x10": 87.51117901499079,
+    "std": 87.59742082074376,
+    "std_x10": 87.59363045888124
+   },
+   "n_raw_ok": 3,
+   "n_unit_ok": 4,
+   "n_either_ok": 5,
+   "n_closer_unit_exact": 1,
+   "n_closer_raw_exact": 0,
+   "std_x10_max_change": 0.019807583474829027,
+   "raw_x10_max_change": 0.6052454606590429,
+   "cells": {
+    "Banking77": {
+     "official": 89.78896103896105,
+     "raw": 89.46428571428571,
+     "unit": 86.42532467532469,
+     "raw_diff": -0.32467532467534,
+     "unit_diff": -3.3636363636363598,
+     "imported": true,
+     "raw_ok": true,
+     "unit_ok": false
+    },
+    "MTOPDomain": {
+     "official": 98.6525,
+     "raw": 98.54081167350662,
+     "unit": 98.54765161878707,
+     "raw_diff": -0.11168832649337901,
+     "unit_diff": -0.10484838121293194,
+     "imported": false,
+     "raw_ok": true,
+     "unit_ok": true
+    },
+    "MassiveIntent": {
+     "official": 84.51244115669132,
+     "raw": 85.26899798251513,
+     "unit": 83.9441829186281,
+     "raw_diff": 0.7565568258238073,
+     "unit_diff": -0.5682582380632226,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "MassiveScenario": {
+     "official": 89.657,
+     "raw": 89.29388029589778,
+     "unit": 89.62340282447882,
+     "raw_diff": -0.3631197041022176,
+     "unit_diff": -0.033597175521180134,
+     "imported": false,
+     "raw_ok": true,
+     "unit_ok": true
+    },
+    "ToxicConversations": {
+     "official": 86.7626953125,
+     "raw": 85.5615234375,
+     "unit": 86.46484375,
+     "raw_diff": -1.201171875,
+     "unit_diff": -0.2978515625,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": true
+    },
+    "TweetSentimentExtraction": {
+     "official": 74.8443689869836,
+     "raw": 73.55404640633843,
+     "unit": 76.03565365025467,
+     "raw_diff": -1.2903225806451672,
+     "unit_diff": 1.1912846632710767,
+     "imported": true,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "AmazonCounterfactual": {
+     "official": 94.14925373134328,
+     "raw": 93.22388059701493,
+     "unit": 93.8955223880597,
+     "raw_diff": -0.9253731343283533,
+     "unit_diff": -0.25373134328357594,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": true
+    }
+   }
+  },
+  {
+   "model": "BAAI/bge-multilingual-gemma2",
+   "dtype": "bfloat16",
+   "norm": 172.80752563476562,
+   "official_mean": 87.61095371274666,
+   "rank_official": 39,
+   "rank_raw": 57,
+   "rank_unit": 57,
+   "mean": {
+    "native": 83.98483396366,
+    "unit": 83.9426758954849,
+    "x0.1": 84.7564737637655,
+    "x10": 83.00031016303988,
+    "std": 84.51150528486392,
+    "std_x10": 84.51271799405626
+   },
+   "n_raw_ok": 1,
+   "n_unit_ok": 0,
+   "n_either_ok": 1,
+   "n_closer_unit_exact": 0,
+   "n_closer_raw_exact": 0,
+   "std_x10_max_change": 0.008488964346353711,
+   "raw_x10_max_change": 2.9825151311364984,
+   "cells": {
+    "Banking77": {
+     "official": 92.53246753246755,
+     "raw": 92.02922077922076,
+     "unit": 91.84740259740259,
+     "raw_diff": -0.5032467532467848,
+     "unit_diff": -0.6850649350649576,
+     "imported": true,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "MTOPDomain": {
+     "official": 98.61149110807114,
+     "raw": 98.15093479252168,
+     "unit": 97.85225718194252,
+     "raw_diff": -0.46055631554945364,
+     "unit_diff": -0.7592339261286156,
+     "imported": true,
+     "raw_ok": true,
+     "unit_ok": false
+    },
+    "MassiveIntent": {
+     "official": 82.04774714189644,
+     "raw": 80.78009414929387,
+     "unit": 78.60121049092132,
+     "raw_diff": -1.2676529926025637,
+     "unit_diff": -3.446536650975119,
+     "imported": true,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "MassiveScenario": {
+     "official": 84.40147948890383,
+     "raw": 83.21116341627437,
+     "unit": 81.80228648285137,
+     "raw_diff": -1.1903160726294573,
+     "unit_diff": -2.5991930060524595,
+     "imported": true,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "ToxicConversations": {
+     "official": 87.34339999999999,
+     "raw": 80.556640625,
+     "unit": 82.5048828125,
+     "raw_diff": -6.786759374999988,
+     "unit_diff": -4.838517187499988,
+     "imported": true,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "TweetSentimentExtraction": {
+     "official": 78.86247877758915,
+     "raw": 72.68817204301075,
+     "unit": 74.40860215053763,
+     "raw_diff": -6.174306734578394,
+     "unit_diff": -4.453876627051514,
+     "imported": true,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "AmazonCounterfactual": {
+     "official": 89.47761194029852,
+     "raw": 80.47761194029852,
+     "unit": 80.58208955223881,
+     "raw_diff": -9.0,
+     "unit_diff": -8.895522388059703,
+     "imported": true,
+     "raw_ok": false,
+     "unit_ok": false
+    }
+   }
+  },
+  {
+   "model": "Linq-AI-Research/Linq-Embed-Mistral",
+   "dtype": "float16",
+   "norm": 133.61878967285156,
+   "official_mean": 81.31887512591702,
+   "rank_official": 66,
+   "rank_raw": 65,
+   "rank_unit": 67,
+   "mean": {
+    "native": 81.65748149641261,
+    "unit": 80.72603536277346,
+    "x0.1": 82.09640210683162,
+    "x10": 80.84571029153189,
+    "std": 81.83108283036847,
+    "std_x10": 81.83067859397103
+   },
+   "n_raw_ok": 3,
+   "n_unit_ok": 5,
+   "n_either_ok": 6,
+   "n_closer_unit_exact": 4,
+   "n_closer_raw_exact": 0,
+   "std_x10_max_change": 0.0028296547821105023,
+   "raw_x10_max_change": 2.2394082044384644,
+   "cells": {
+    "Banking77": {
+     "official": 87.88311688311688,
+     "raw": 87.62337662337663,
+     "unit": 82.69155844155843,
+     "raw_diff": -0.25974025974025494,
+     "unit_diff": -5.191558441558456,
+     "imported": true,
+     "raw_ok": true,
+     "unit_ok": false
+    },
+    "MTOPDomain": {
+     "official": 96.4204,
+     "raw": 96.97218422252621,
+     "unit": 96.41814865481078,
+     "raw_diff": 0.5517842225262086,
+     "unit_diff": -0.00225134518922232,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": true
+    },
+    "MassiveIntent": {
+     "official": 81.0121,
+     "raw": 82.73705447209146,
+     "unit": 81.05917955615332,
+     "raw_diff": 1.7249544720914542,
+     "unit_diff": 0.04707955615332082,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": true
+    },
+    "MassiveScenario": {
+     "official": 82.90520000000001,
+     "raw": 84.85205110961667,
+     "unit": 82.93544048419636,
+     "raw_diff": 1.9468511096166594,
+     "unit_diff": 0.030240484196355055,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": true
+    },
+    "ToxicConversations": {
+     "official": 71.2938,
+     "raw": 70.244140625,
+     "unit": 71.8505859375,
+     "raw_diff": -1.0496593750000045,
+     "unit_diff": 0.5567859374999955,
+     "imported": true,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "TweetSentimentExtraction": {
+     "official": 64.7623089983022,
+     "raw": 64.66610073571024,
+     "unit": 65.12733446519525,
+     "raw_diff": -0.0962082625919578,
+     "unit_diff": 0.3650254668930444,
+     "imported": true,
+     "raw_ok": true,
+     "unit_ok": true
+    },
+    "AmazonCounterfactual": {
+     "official": 84.95519999999999,
+     "raw": 84.50746268656715,
+     "unit": 85.0,
+     "raw_diff": -0.44773731343283885,
+     "unit_diff": 0.04480000000000928,
+     "imported": false,
+     "raw_ok": true,
+     "unit_ok": true
+    }
+   }
+  },
+  {
+   "model": "BidirLM/BidirLM-Omni-2.5B-Embedding",
+   "dtype": "bfloat16",
+   "norm": 88.98542022705078,
+   "official_mean": 80.61305714285714,
+   "rank_official": 68,
+   "rank_raw": 68,
+   "rank_unit": 77,
+   "mean": {
+    "native": 80.59390551381273,
+    "unit": 78.73153303965232,
+    "x0.1": 81.193446736543,
+    "x10": 80.15227518825677,
+    "std": 80.90648604864232,
+    "std_x10": 80.90835786785969
+   },
+   "n_raw_ok": 7,
+   "n_unit_ok": 1,
+   "n_either_ok": 7,
+   "n_closer_unit_exact": 0,
+   "n_closer_raw_exact": 6,
+   "std_x10_max_change": 0.009740259740265156,
+   "raw_x10_max_change": 0.6993947545393397,
+   "cells": {
+    "Banking77": {
+     "official": 84.974,
+     "raw": 84.96103896103895,
+     "unit": 74.43506493506493,
+     "raw_diff": -0.01296103896105194,
+     "unit_diff": -10.538935064935075,
+     "imported": false,
+     "raw_ok": true,
+     "unit_ok": false
+    },
+    "MTOPDomain": {
+     "official": 95.3146,
+     "raw": 95.32603739170085,
+     "unit": 94.75376196990423,
+     "raw_diff": 0.011437391700852118,
+     "unit_diff": -0.5608380300957663,
+     "imported": false,
+     "raw_ok": true,
+     "unit_ok": false
+    },
+    "MassiveIntent": {
+     "official": 81.6476,
+     "raw": 81.63416274377943,
+     "unit": 79.6637525218561,
+     "raw_diff": -0.013437256220569793,
+     "unit_diff": -1.9838474781439004,
+     "imported": false,
+     "raw_ok": true,
+     "unit_ok": false
+    },
+    "MassiveScenario": {
+     "official": 82.95559999999999,
+     "raw": 82.96570275722932,
+     "unit": 80.32279757901814,
+     "raw_diff": 0.010102757229333292,
+     "unit_diff": -2.6328024209818466,
+     "imported": false,
+     "raw_ok": true,
+     "unit_ok": false
+    },
+    "ToxicConversations": {
+     "official": 70.0098,
+     "raw": 70.0,
+     "unit": 70.859375,
+     "raw_diff": -0.009799999999998477,
+     "unit_diff": 0.8495750000000015,
+     "imported": false,
+     "raw_ok": true,
+     "unit_ok": false
+    },
+    "TweetSentimentExtraction": {
+     "official": 66.5988,
+     "raw": 66.59875495189587,
+     "unit": 68.48896434634975,
+     "raw_diff": -4.5048104126976796e-05,
+     "unit_diff": 1.8901643463497493,
+     "imported": false,
+     "raw_ok": true,
+     "unit_ok": false
+    },
+    "AmazonCounterfactual": {
+     "official": 82.791,
+     "raw": 82.67164179104478,
+     "unit": 82.59701492537313,
+     "raw_diff": -0.11935820895521942,
+     "unit_diff": -0.1939850746268661,
+     "imported": false,
+     "raw_ok": true,
+     "unit_ok": true
+    }
+   }
+  },
+  {
+   "model": "Salesforce/SFR-Embedding-Mistral",
+   "dtype": "float16",
+   "norm": 306.0276794433594,
+   "official_mean": 78.42220348021289,
+   "rank_official": 81,
+   "rank_raw": 77,
+   "rank_unit": 83,
+   "mean": {
+    "native": 79.29650427576816,
+    "unit": 78.00363665853685,
+    "x0.1": 79.83488244727002,
+    "x10": 77.87567629001208,
+    "std": 79.55889727947569,
+    "std_x10": 79.55600803919863
+   },
+   "n_raw_ok": 3,
+   "n_unit_ok": 4,
+   "n_either_ok": 6,
+   "n_closer_unit_exact": 4,
+   "n_closer_raw_exact": 2,
+   "std_x10_max_change": 0.016977928692707422,
+   "raw_x10_max_change": 5.006493506493504,
+   "cells": {
+    "Banking77": {
+     "official": 88.81168831168831,
+     "raw": 88.77597402597402,
+     "unit": 83.6590909090909,
+     "raw_diff": -0.035714285714291805,
+     "unit_diff": -5.152597402597408,
+     "imported": true,
+     "raw_ok": true,
+     "unit_ok": false
+    },
+    "MTOPDomain": {
+     "official": 95.8824,
+     "raw": 96.34518923848609,
+     "unit": 95.88235294117646,
+     "raw_diff": 0.46278923848608144,
+     "unit_diff": -4.7058823540169215e-05,
+     "imported": false,
+     "raw_ok": true,
+     "unit_ok": true
+    },
+    "MassiveIntent": {
+     "official": 77.0545,
+     "raw": 79.86550100874243,
+     "unit": 77.044384667115,
+     "raw_diff": 2.811001008742423,
+     "unit_diff": -0.010115332885007433,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": true
+    },
+    "MassiveScenario": {
+     "official": 79.731,
+     "raw": 82.08473436449226,
+     "unit": 79.72091459314056,
+     "raw_diff": 2.3537343644922686,
+     "unit_diff": -0.0100854068594316,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": true
+    },
+    "ToxicConversations": {
+     "official": 69.3294,
+     "raw": 66.513671875,
+     "unit": 70.4638671875,
+     "raw_diff": -2.815728125000007,
+     "unit_diff": 1.1344671874999932,
+     "imported": true,
+     "raw_ok": false,
+     "unit_ok": false
+    },
+    "TweetSentimentExtraction": {
+     "official": 63.63893604980192,
+     "raw": 63.624787775891335,
+     "unit": 64.7623089983022,
+     "raw_diff": -0.014148273910585374,
+     "unit_diff": 1.1233729485002826,
+     "imported": true,
+     "raw_ok": true,
+     "unit_ok": false
+    },
+    "AmazonCounterfactual": {
+     "official": 74.50750000000001,
+     "raw": 77.86567164179104,
+     "unit": 74.49253731343283,
+     "raw_diff": 3.3581716417910314,
+     "unit_diff": -0.014962686567173478,
+     "imported": false,
+     "raw_ok": false,
+     "unit_ok": true
+    }
+   }
+  }
+ ],
+ "already_unit_in_37": {
+  "cells": [
+   [
+    "hotchpotch/bekko-static-embedding-v1",
+    "MassiveIntent"
+   ],
+   [
+    "hotchpotch/bekko-static-embedding-v1",
+    "ToxicConversations"
+   ],
+   [
+    "hotchpotch/bekko-static-embedding-v1",
+    "AmazonCounterfactual"
+   ]
+  ],
+  "swaps": 696,
+  "tau_b": 0.956677352089882,
+  "max_move": 56,
+  "fall": 30,
+  "rise": 7,
+  "ranks": {
+   "hotchpotch/bekko-static-embedding-v1": [
+    194,
+    181
+   ]
+  }
+ }
+}

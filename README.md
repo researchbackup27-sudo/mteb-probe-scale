@@ -32,6 +32,9 @@ Code for:
   - `analyze_ranks_pl_excl.py`: the Polish ranking without the models that do not reproduce.
   - `top_audit.py`: normalisation status of the top of the official ranking.
   - `imported_scores.py`: official scores imported from model cards, and the ranking without those models.
+  - `analyze_large.py`: ten models above 600 million parameters: whether each official score matches raw or
+    unit-length vectors, and the rank under each. Their scores (`data/rescore_large.jsonl`) were computed on
+    NVIDIA T4 GPUs with the arms of `rescore.py` and `fixarms.py`, in half precision except for stella_en_1.5B_v5.
   - `alt_footings.py`: rankings at 0.1, 1 and 10 times unit length on the models encoded for this check
     (the re-scored models and the normalised models in `data/rescore_normalized.jsonl`).
   - `paper_numbers.py`: the numbers quoted in the text, as LaTeX macros.
@@ -63,6 +66,7 @@ python scripts/sweep_summary.py
 python scripts/analyze_fix.py
 python scripts/top_audit.py
 python scripts/imported_scores.py
+python scripts/analyze_large.py
 python scripts/alt_footings.py
 python scripts/indep_ranks.py
 python scripts/paper_numbers.py
