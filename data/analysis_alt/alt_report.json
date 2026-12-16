@@ -4,45 +4,45 @@
  "n_normalized": 78,
  "footings": {
   "0.1": {
-   "kendall_tau_b": 0.5636918382913807,
+   "kendall_tau_b": 0.5639969488939742,
    "n_pairs": 6555,
-   "n_pairs_swapped": 1430,
+   "n_pairs_swapped": 1429,
    "rescored_down": 13,
    "rescored_up": 24,
    "max_abs_move": 90,
    "median_mean7_change_rescored": -0.05074613884016976,
-   "normalized_loss_q75": 0.09958621617468788,
+   "normalized_loss_q75": 0.09958621617468782,
    "normalized_loss_max": 0.29894001795721825,
    "median_mean7_change_normalized": -0.028658298376999347,
    "rescored_same_direction_as_unit": 21
   },
   "1.0": {
-   "kendall_tau_b": 0.8922959572845157,
+   "kendall_tau_b": 0.891075514874142,
    "n_pairs": 6555,
-   "n_pairs_swapped": 353,
+   "n_pairs_swapped": 357,
    "rescored_down": 29,
    "rescored_up": 8,
    "max_abs_move": 28,
-   "median_mean7_change_rescored": -0.02149863569691457,
-   "normalized_loss_q75": 1.6696282991723876e-06,
-   "normalized_loss_max": 0.00011335024717351594,
+   "median_mean7_change_rescored": -0.02149863569691468,
+   "normalized_loss_q75": 1.6696282992001432e-06,
+   "normalized_loss_max": 0.00011335024717362696,
    "median_mean7_change_normalized": 0.0
   },
   "10.0": {
-   "kendall_tau_b": 0.84744469870328,
+   "kendall_tau_b": 0.8477498093058735,
    "n_pairs": 6555,
-   "n_pairs_swapped": 500,
+   "n_pairs_swapped": 499,
    "rescored_down": 32,
-   "rescored_up": 5,
-   "max_abs_move": 41,
+   "rescored_up": 4,
+   "max_abs_move": 43,
    "median_mean7_change_rescored": 0.0007681690266924113,
-   "normalized_loss_q75": -0.009389108796480361,
+   "normalized_loss_q75": -0.009389108796480472,
    "normalized_loss_max": 0.011858886967583415,
-   "median_mean7_change_normalized": 0.01771045298805185,
-   "rescored_same_direction_as_unit": 34
+   "median_mean7_change_normalized": 0.017710452988051795,
+   "rescored_same_direction_as_unit": 33
   }
  },
- "normalized_repro_within_0.5pt": 0.7545787545787546,
+ "normalized_repro_within_0.5pt": 0.8186813186813187,
  "normalized_repro_by_task": {
   "Banking77Classification": 0.6282051282051282,
   "MTOPDomainClassification": 0.9487179487179487,
@@ -50,9 +50,9 @@
   "MassiveScenarioClassification": 0.9102564102564102,
   "ToxicConversationsClassification": 0.7051282051282052,
   "TweetSentimentExtractionClassification": 0.6794871794871795,
-  "AmazonCounterfactualClassification": 0.47435897435897434
+  "AmazonCounterfactualClassification": 0.9230769230769231
  },
- "normalized_models_off_any_task": 55,
+ "normalized_models_off_any_task": 32,
  "normalized_unit_max_task_shift": 0.003857421874999989,
  "normalized_unit_max_mean7_shift": 0.0007294152301326509,
  "unit_pairs_swapped_both_normalized": 0

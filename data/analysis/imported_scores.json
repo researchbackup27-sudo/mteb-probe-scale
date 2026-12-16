@@ -1,0 +1,30 @@
+{
+ "cells": 1778,
+ "imported_cells": 352,
+ "imported_models": 87,
+ "all_seven_imported": 26,
+ "rescored_with_imported": [
+  "Mihaiii/Ivysaur",
+  "WhereIsAI/UAE-Large-V1",
+  "llmrails/ember-v1",
+  "minishlab/M2V_base_glove",
+  "minishlab/M2V_base_glove_subword",
+  "mixedbread-ai/mxbai-embed-2d-large-v1"
+ ],
+ "all": {
+  "models": 254,
+  "pairs": 32131,
+  "swaps": 710,
+  "swap_pct": 2.209704024151131,
+  "tau_b": 0.9558059195169774,
+  "max_move": 57
+ },
+ "without_imported": {
+  "models": 167,
+  "pairs": 13861,
+  "swaps": 348,
+  "swap_pct": 2.5106413678666764,
+  "tau_b": 0.9497871726426664,
+  "max_move": 33
+ }
+}

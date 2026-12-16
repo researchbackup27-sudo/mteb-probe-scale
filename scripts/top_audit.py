@@ -11,7 +11,7 @@ def group(s):
             "unnormalized?": "unnormalised", "api": "api", "unknown": "unknown"}.get(s, "unknown")
 failed = {json.loads(l).get("model") for l in open(f"{W}/rescore_unnormalized_failures.jsonl")}
 out = {}
-for top in (20, 50, 78):
+for top in (20, 50, 77):
     ms = [m for r, m in ranks if r <= top]
     c = {"normalised": 0, "unnormalised": 0, "api": 0, "unknown": 0}
     big = fail = code = 0

@@ -31,6 +31,7 @@ Code for:
     non-reproducing models, Polish).
   - `analyze_ranks_pl_excl.py`: the Polish ranking without the models that do not reproduce.
   - `top_audit.py`: normalisation status of the top of the official ranking.
+  - `imported_scores.py`: official scores imported from model cards, and the ranking without those models.
   - `alt_footings.py`: rankings at 0.1, 1 and 10 times unit length on the models encoded for this check
     (the re-scored models and the normalised models in `data/rescore_normalized.jsonl`).
   - `paper_numbers.py`: the numbers quoted in the text, as LaTeX macros.
@@ -61,6 +62,7 @@ python scripts/repro_tophalf.py
 python scripts/sweep_summary.py
 python scripts/analyze_fix.py
 python scripts/top_audit.py
+python scripts/imported_scores.py
 python scripts/alt_footings.py
 python scripts/indep_ranks.py
 python scripts/paper_numbers.py

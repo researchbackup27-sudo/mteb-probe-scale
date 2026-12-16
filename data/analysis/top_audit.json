@@ -4,10 +4,10 @@
   "unnormalised_over_600M": 2,
   "unnormalised_failed_to_load": 0,
   "unnormalised_repository_code": 0,
-  "normalised": 15,
+  "normalised": 13,
   "unnormalised": 2,
-  "api": 3,
-  "unknown": 0
+  "api": 4,
+  "unknown": 1
  },
  "top50": {
   "n": 50,
@@ -19,14 +19,14 @@
   "api": 6,
   "unknown": 6
  },
- "top78": {
-  "n": 78,
+ "top77": {
+  "n": 77,
   "unnormalised_over_600M": 10,
   "unnormalised_failed_to_load": 4,
   "unnormalised_repository_code": 4,
   "normalised": 36,
   "unnormalised": 18,
   "api": 10,
-  "unknown": 14
+  "unknown": 13
  }
 }

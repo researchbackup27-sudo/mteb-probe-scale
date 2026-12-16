@@ -122,47 +122,47 @@
  },
  "rankings": {
   "primary_7task_delta": {
-   "kendall_tau_b": 0.9554946935980827,
+   "kendall_tau_b": 0.9558059195169772,
    "n_pairs_total": 32131,
-   "n_pairs_swapped": 715,
-   "n_pairs_swapped_robust": 562,
+   "n_pairs_swapped": 710,
+   "n_pairs_swapped_robust": 546,
    "n_pairs_swapped_both_rescored": 55,
    "n_models_moved_by_own_rescore": 37,
-   "n_models_moved_only_by_being_passed": 126,
-   "max_abs_displacement": 58,
+   "n_models_moved_only_by_being_passed": 125,
+   "max_abs_displacement": 57,
    "n_rescored": 37
   },
   "imdb_official_8task_delta": {
-   "kendall_tau_b": 0.9677569948025271,
+   "kendall_tau_b": 0.9671345429647379,
    "n_pairs_total": 32131,
-   "n_pairs_swapped": 518,
-   "n_pairs_swapped_robust": 412,
-   "n_pairs_swapped_both_rescored": 44,
+   "n_pairs_swapped": 528,
+   "n_pairs_swapped_robust": 415,
+   "n_pairs_swapped_both_rescored": 45,
    "n_models_moved_by_own_rescore": 36,
-   "n_models_moved_only_by_being_passed": 121,
-   "max_abs_displacement": 46,
+   "n_models_moved_only_by_being_passed": 119,
+   "max_abs_displacement": 45,
    "n_rescored": 37
   },
   "direct_7task": {
-   "kendall_tau_b": 0.9407425850424822,
+   "kendall_tau_b": 0.9419252435342814,
    "n_pairs_total": 32131,
-   "n_pairs_swapped": 952,
-   "n_pairs_swapped_robust": 561,
+   "n_pairs_swapped": 933,
+   "n_pairs_swapped_robust": 545,
    "n_pairs_swapped_both_rescored": 98,
    "n_models_moved_by_own_rescore": 37,
-   "n_models_moved_only_by_being_passed": 133,
-   "max_abs_displacement": 150,
+   "n_models_moved_only_by_being_passed": 135,
+   "max_abs_displacement": 151,
    "n_rescored": 37
   },
   "excl3_7task_delta": {
-   "kendall_tau_b": 0.9635865674893405,
+   "kendall_tau_b": 0.9637733030406771,
    "n_pairs_total": 32131,
-   "n_pairs_swapped": 585,
-   "n_pairs_swapped_robust": 458,
-   "n_pairs_swapped_both_rescored": 39,
+   "n_pairs_swapped": 582,
+   "n_pairs_swapped_robust": 440,
+   "n_pairs_swapped_both_rescored": 40,
    "n_models_moved_by_own_rescore": 34,
-   "n_models_moved_only_by_being_passed": 131,
-   "max_abs_displacement": 55,
+   "n_models_moved_only_by_being_passed": 128,
+   "max_abs_displacement": 57,
    "n_rescored": 34
   },
   "independent_script": {
@@ -172,9 +172,9 @@
     "hotchpotch/bekko-embedding-v1-a25m",
     "hotchpotch/bekko-embedding-v1-a8m"
    ],
-   "kendall_tau_b": 0.9554946935980828,
-   "discordant_pairs": 715,
-   "concordant_pairs": 31416,
+   "kendall_tau_b": 0.9558059195169774,
+   "discordant_pairs": 710,
+   "concordant_pairs": 31421,
    "rescored_with_changed_score": 37
   }
  },
@@ -183,29 +183,29 @@
    "model": "Gameselo/STS-multilingual-mpnet-base-v2",
    "native_norm": 3.613426923751831,
    "mean7_change_pp": -2.4220464364995538,
-   "rank_official": 190,
-   "rank_unit": 214
+   "rank_official": 191,
+   "rank_unit": 218
   },
   {
    "model": "ManiacLabs/miniac-embed",
    "native_norm": 16.35239451272147,
    "mean7_change_pp": -1.6757537277209522,
-   "rank_official": 131,
+   "rank_official": 130,
    "rank_unit": 159
   },
   {
    "model": "Mihaiii/Bulbasaur",
    "native_norm": 8.207392811775208,
    "mean7_change_pp": -2.7002421146617963,
-   "rank_official": 160,
+   "rank_official": 164,
    "rank_unit": 183
   },
   {
    "model": "Mihaiii/Ivysaur",
    "native_norm": 8.184466566358294,
    "mean7_change_pp": -2.1498635696914588,
-   "rank_official": 145,
-   "rank_unit": 176
+   "rank_official": 147,
+   "rank_unit": 177
   },
   {
    "model": "Mihaiii/Venusaur",
@@ -218,15 +218,15 @@
    "model": "Mihaiii/gte-micro-v4",
    "native_norm": 8.564239576458931,
    "mean7_change_pp": -3.020132242312858,
-   "rank_official": 157,
-   "rank_unit": 185
+   "rank_official": 160,
+   "rank_unit": 187
   },
   {
    "model": "MongoDB/mdbr-leaf-mt",
    "native_norm": 16.71025058201381,
    "mean7_change_pp": -1.7086012467065173,
-   "rank_official": 128,
-   "rank_unit": 150
+   "rank_official": 127,
+   "rank_unit": 148
   },
   {
    "model": "Omartificial-Intelligence-Space/Arabert-all-nli-triplet-Matryoshka",
@@ -240,14 +240,14 @@
    "native_norm": 4.265279293060303,
    "mean7_change_pp": -3.031722950413839,
    "rank_official": 184,
-   "rank_unit": 216
+   "rank_unit": 215
   },
   {
    "model": "Omartificial-Intelligence-Space/Arabic-all-nli-triplet-Matryoshka",
    "native_norm": 3.4119478464126587,
    "mean7_change_pp": -0.9223906977733722,
    "rank_official": 141,
-   "rank_unit": 155
+   "rank_unit": 154
   },
   {
    "model": "Omartificial-Intelligence-Space/Arabic-mpnet-base-all-nli-triplet",
@@ -261,13 +261,13 @@
    "native_norm": 7.886564356940133,
    "mean7_change_pp": -3.8819358369102988,
    "rank_official": 238,
-   "rank_unit": 241
+   "rank_unit": 242
   },
   {
    "model": "WhereIsAI/UAE-Large-V1",
    "native_norm": 18.459158761160715,
    "mean7_change_pp": -1.2979746565861634,
-   "rank_official": 96,
+   "rank_official": 99,
    "rank_unit": 106
   },
   {
@@ -281,15 +281,15 @@
    "model": "deepfile/embedder-100p",
    "native_norm": 2.5931278467178345,
    "mean7_change_pp": -1.270719419421616,
-   "rank_official": 151,
-   "rank_unit": 165
+   "rank_official": 153,
+   "rank_unit": 168
   },
   {
    "model": "hotchpotch/bekko-static-embedding-v1",
    "native_norm": 165.04164232526506,
    "mean7_change_pp": 2.1797223632699203,
    "rank_official": 194,
-   "rank_unit": 168
+   "rank_unit": 167
   },
   {
    "model": "ibm-granite/granite-embedding-english-r2",
@@ -323,22 +323,22 @@
    "model": "minishlab/M2V_base_glove",
    "native_norm": 24.387877464294434,
    "mean7_change_pp": 1.5556826585975378,
-   "rank_official": 223,
-   "rank_unit": 206
+   "rank_official": 221,
+   "rank_unit": 204
   },
   {
    "model": "minishlab/M2V_base_glove_subword",
    "native_norm": 28.738730703081405,
    "mean7_change_pp": 1.1896205926750099,
-   "rank_official": 224,
-   "rank_unit": 213
+   "rank_official": 222,
+   "rank_unit": 211
   },
   {
    "model": "minishlab/M2V_base_output",
    "native_norm": 25.125678956508636,
    "mean7_change_pp": 1.2092304552068731,
-   "rank_official": 221,
-   "rank_unit": 209
+   "rank_official": 220,
+   "rank_unit": 207
   },
   {
    "model": "mixedbread-ai/mxbai-embed-2d-large-v1",
@@ -351,7 +351,7 @@
    "model": "mixedbread-ai/mxbai-embed-large-v1",
    "native_norm": 18.166067259652273,
    "mean7_change_pp": -1.4609506368178102,
-   "rank_official": 95,
+   "rank_official": 97,
    "rank_unit": 109
   },
   {
@@ -365,56 +365,56 @@
    "model": "prdev/mini-gte",
    "native_norm": 16.83390235900879,
    "mean7_change_pp": -0.4761644698359253,
-   "rank_official": 79,
+   "rank_official": 78,
    "rank_unit": 81
   },
   {
    "model": "sdadas/mmlw-e5-base",
    "native_norm": 16.467151505606516,
    "mean7_change_pp": -2.7215655053129617,
-   "rank_official": 101,
-   "rank_unit": 134
+   "rank_official": 103,
+   "rank_unit": 135
   },
   {
    "model": "sdadas/mmlw-e5-large",
    "native_norm": 19.968208176749094,
    "mean7_change_pp": -2.983183887422112,
-   "rank_official": 86,
+   "rank_official": 87,
    "rank_unit": 122
   },
   {
    "model": "sdadas/mmlw-e5-small",
    "native_norm": 9.273625101361956,
    "mean7_change_pp": -3.832718251602006,
-   "rank_official": 123,
+   "rank_official": 121,
    "rank_unit": 178
   },
   {
    "model": "sdadas/mmlw-roberta-base",
    "native_norm": 15.827343736376081,
    "mean7_change_pp": -4.171550302070175,
-   "rank_official": 105,
+   "rank_official": 107,
    "rank_unit": 163
   },
   {
    "model": "sdadas/mmlw-roberta-large",
    "native_norm": 19.557607786996023,
    "mean7_change_pp": -3.9488927439393757,
-   "rank_official": 85,
+   "rank_official": 84,
    "rank_unit": 136
   },
   {
    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
    "native_norm": 4.727209227425711,
    "mean7_change_pp": -1.3071920786144957,
-   "rank_official": 191,
-   "rank_unit": 200
+   "rank_official": 187,
+   "rank_unit": 198
   },
   {
    "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
    "native_norm": 3.0059155566351756,
    "mean7_change_pp": -1.7016883266469742,
-   "rank_official": 149,
+   "rank_official": 148,
    "rank_unit": 169
   },
   {
@@ -428,8 +428,8 @@
    "model": "sentence-transformers/static-similarity-mrl-multilingual-v1",
    "native_norm": 113.68049839564732,
    "mean7_change_pp": 1.5574450012598948,
-   "rank_official": 226,
-   "rank_unit": 210
+   "rank_official": 225,
+   "rank_unit": 209
   },
   {
    "model": "silma-ai/silma-embeddding-matryoshka-v0.1",
@@ -441,7 +441,7 @@
  ],
  "n_down": 30,
  "n_up": 7,
- "n_rescored_top_half": 10,
+ "n_rescored_top_half": 11,
  "norm_range": [
   2.5931278467178345,
   165.04164232526506

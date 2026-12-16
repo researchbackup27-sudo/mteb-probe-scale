@@ -68,7 +68,7 @@ mac["enAnyOff"], mac["enAllOff"] = map(str, _offcounts(f"{W}/rescore_unnormalize
 mac["plAnyOff"], mac["plAllOff"] = map(str, _offcounts(f"{W}/rescore_pl.jsonl", f"{W}/official_scores_pl.csv", pr["rescored_models"]))
 _ta = json.load(open(f"{W}/analysis/top_audit.json"))
 for _k, _v in _ta.items():
-    _s = _k.replace("top", "Top").replace("20", "Twenty").replace("50", "Fifty").replace("78", "Seventyeight")
+    _s = _k.replace("top", "Top").replace("20", "Twenty").replace("50", "Fifty").replace("77", "Seventyseven")
     mac[f"ta{_s}Un"] = str(_v["unnormalised"]); mac[f"ta{_s}Big"] = str(_v["unnormalised_over_600M"])
     mac[f"ta{_s}Fail"] = str(_v["unnormalised_failed_to_load"]); mac[f"ta{_s}Code"] = str(_v["unnormalised_repository_code"])
     mac[f"ta{_s}Api"] = str(_v["api"]); mac[f"ta{_s}Unk"] = str(_v["unknown"])
